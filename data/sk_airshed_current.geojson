@@ -6,38 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -106.4,
-          52.2667
-        ]
-      },
-      "properties": {
-        "station_name": "Clavet",
-        "network": "WYAMZ",
-        "province": "SK",
-        "reading_date": "2026-11-29T07:00:00+00:00",
-        "source_url": "https://wyamz.ca/clavet-air-quality/",
-        "NO": -0.2,
-        "NO2": 1.0,
-        "NOX": 0.9,
-        "O3": 29.4,
-        "PM2.5": 1.0,
-        "TEMP": -3.3,
-        "WS": 2.1,
-        "WD": 298.8,
-        "RH": 70.0,
-        "AP": 953.2,
-        "AQI": 15.0,
-        "AQHI_calc": 1.72,
-        "aqhi_display": 2,
-        "aqhi_color": "#0099cb",
-        "aqhi_category": "Low"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -109.1333,
           51.9167
         ]
@@ -46,17 +14,17 @@
         "station_name": "Kerrobert",
         "network": "WYAMZ",
         "province": "SK",
-        "reading_date": "2026-11-29T07:00:00+00:00",
+        "reading_date": "2026-11-29T08:00:00+00:00",
         "source_url": "https://wyamz.ca/kindersley-air-quality/",
         "SO2": 0.3,
-        "H2S": 0.3,
+        "H2S": 0.1,
         "PM2.5": 1.0,
-        "TEMP": -5.1,
-        "WS": 2.1,
-        "WD": 291.9,
-        "RH": 77.7,
-        "AP": 933.7,
-        "AQI": 2.0,
+        "TEMP": -4.4,
+        "WS": 2.7,
+        "WD": 311.3,
+        "RH": 77.3,
+        "AP": 933.4,
+        "AQI": 1.0,
         "aqhi_display": null,
         "aqhi_color": "#D3D3D3",
         "aqhi_category": null
@@ -228,22 +196,22 @@
         "station_name": "East Regina",
         "network": "GPAZ",
         "province": "SK",
-        "reading_date": "2026-11-29T08:00:00+00:00",
+        "reading_date": "2026-11-29T09:00:00+00:00",
         "source_url": "https://www.gpaz.org/airquality/airqualityCB.php?CB=EastRegina",
         "NO": 0.0,
-        "NO2": 0.9,
-        "NOX": 0.7,
-        "SO2": 2.1,
+        "NO2": 1.1,
+        "NOX": 0.9,
+        "SO2": 2.2,
         "H2S": 0.0,
-        "O3": 23.1,
+        "O3": 23.2,
         "PM2.5": 6.2,
-        "TEMP": -4.19,
-        "WS": 4.0,
-        "WD": 316.0,
-        "RH": 77.0,
+        "TEMP": -4.33,
+        "WS": 4.1,
+        "WD": 320.0,
+        "RH": 74.9,
         "AP": 0.0,
         "PRE": 0.0,
-        "AQHI_calc": 1.5,
+        "AQHI_calc": 1.55,
         "aqhi_display": 2,
         "aqhi_color": "#0099cb",
         "aqhi_category": "Low"
@@ -254,47 +222,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -103.05,
-          49.6667
+          -106.4,
+          52.2667
         ]
       },
       "properties": {
-        "station_name": "Stoughton",
-        "network": "SESAA",
+        "station_name": "Clavet",
+        "network": "WYAMZ",
         "province": "SK",
-        "reading_date": "2026-11-29T03:00:00+00:00",
-        "source_url": "https://sesaa.ca/stoughton-air-quality/",
-        "PM2.5": 5.0,
-        "TEMP": -0.8,
-        "WS": 4.1,
-        "WD": 83.4,
-        "RH": 81.9,
-        "AP": 940.0,
-        "aqhi_display": null,
-        "aqhi_color": "#D3D3D3",
-        "aqhi_category": null,
-        "held": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -101.9667,
-          49.6667
-        ]
-      },
-      "properties": {
-        "station_name": "Wauchope",
-        "network": "SESAA",
-        "province": "SK",
-        "reading_date": "2026-11-29T03:00:00+00:00",
-        "source_url": "https://sesaa.ca/wauchope-air-quality/",
-        "PM2.5": 6.0,
-        "aqhi_display": null,
-        "aqhi_color": "#D3D3D3",
-        "aqhi_category": null,
+        "reading_date": "2026-11-29T07:00:00+00:00",
+        "source_url": "https://wyamz.ca/clavet-air-quality/",
+        "NO": -0.2,
+        "NO2": 1.0,
+        "NOX": 0.9,
+        "O3": 29.4,
+        "PM2.5": 1.0,
+        "TEMP": -3.3,
+        "WS": 2.1,
+        "WD": 298.8,
+        "RH": 70.0,
+        "AP": 953.2,
+        "AQI": 15.0,
+        "AQHI_calc": 1.72,
+        "aqhi_display": 2,
+        "aqhi_color": "#0099cb",
+        "aqhi_category": "Low",
         "held": true
       }
     },
