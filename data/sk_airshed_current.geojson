@@ -6,6 +6,339 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -106.4,
+          52.2667
+        ]
+      },
+      "properties": {
+        "station_name": "Clavet",
+        "network": "WYAMZ",
+        "province": "SK",
+        "reading_date": "2026-12-11T11:00:00+00:00",
+        "source_url": "https://wyamz.ca/clavet-air-quality/",
+        "NO": 1.4,
+        "NO2": 2.9,
+        "NOX": 4.3,
+        "O3": 22.1,
+        "PM2.5": 1.0,
+        "TEMP": 0.3,
+        "WS": 0.9,
+        "WD": 181.7,
+        "RH": 73.4,
+        "AP": 927.4,
+        "AQI": 11.0,
+        "AQHI_calc": 1.52,
+        "aqhi_display": 2,
+        "aqhi_color": "#0099cb",
+        "aqhi_category": "Low"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.3106,
+          53.0961
+        ]
+      },
+      "properties": {
+        "station_name": "Maidstone",
+        "network": "WYAMZ",
+        "province": "SK",
+        "reading_date": "2026-12-11T11:00:00+00:00",
+        "source_url": "https://wyamz.ca/maidstone-air-quality/",
+        "SO2": 0.72,
+        "H2S": 0.75,
+        "TEMP": -7.18,
+        "WS": 1.22,
+        "WD": 322.73,
+        "RH": 79.89,
+        "AP": 920.81,
+        "aqhi_display": null,
+        "aqhi_color": "#D3D3D3",
+        "aqhi_category": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.1333,
+          51.9167
+        ]
+      },
+      "properties": {
+        "station_name": "Kerrobert",
+        "network": "WYAMZ",
+        "province": "SK",
+        "reading_date": "2026-12-11T11:00:00+00:00",
+        "source_url": "https://wyamz.ca/kindersley-air-quality/",
+        "SO2": 0.1,
+        "H2S": 0.4,
+        "PM2.5": 3.0,
+        "TEMP": 3.3,
+        "WS": 3.1,
+        "WD": 249.3,
+        "RH": 67.3,
+        "AP": 905.8,
+        "AQI": 2.0,
+        "aqhi_display": null,
+        "aqhi_color": "#D3D3D3",
+        "aqhi_category": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.0839,
+          50.6497
+        ]
+      },
+      "properties": {
+        "station_name": "Esterhazy",
+        "network": "SESAA",
+        "province": "SK",
+        "reading_date": "2026-12-11T12:00:00+00:00",
+        "source_url": "https://sesaa.ca/esterhazy-air-quality/",
+        "NO": 2.5,
+        "NO2": 7.7,
+        "NOX": 10.2,
+        "O3": 7.5,
+        "PM2.5": 3.7,
+        "TEMP": -5.0,
+        "WS": 0.9,
+        "WD": 63.3,
+        "RH": 81.1,
+        "AP": 933.6,
+        "AQI": 4.0,
+        "AQHI_calc": 1.1,
+        "aqhi_display": 1,
+        "aqhi_color": "#01cbff",
+        "aqhi_category": "Low"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.7194,
+          49.1936
+        ]
+      },
+      "properties": {
+        "station_name": "Glen Ewen",
+        "network": "SESAA",
+        "province": "SK",
+        "reading_date": "2026-12-11T12:00:00+00:00",
+        "source_url": "https://sesaa.ca/glen-ewen-air-quality/",
+        "NO": -0.4,
+        "NO2": 3.2,
+        "NOX": 2.8,
+        "SO2": 0.6,
+        "H2S": 1.3,
+        "O3": 13.4,
+        "TEMP": -1.2,
+        "WS": 0.5,
+        "WD": 214.5,
+        "RH": 82.7,
+        "AP": 928.7,
+        "AQI": 7.0,
+        "aqhi_display": null,
+        "aqhi_color": "#D3D3D3",
+        "aqhi_category": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.1667,
+          49.2333
+        ]
+      },
+      "properties": {
+        "station_name": "Oxbow",
+        "network": "SESAA",
+        "province": "SK",
+        "reading_date": "2026-12-11T12:00:00+00:00",
+        "source_url": "https://sesaa.ca/oxbow-air-quality/",
+        "NO": -0.3,
+        "NO2": 20.6,
+        "NOX": 20.3,
+        "SO2": 0.4,
+        "H2S": 1.0,
+        "PM2.5": 2.4,
+        "TEMP": 0.2,
+        "WS": 3.5,
+        "WD": 200.7,
+        "RH": 81.0,
+        "AP": 929.7,
+        "AQI": 5.0,
+        "aqhi_display": null,
+        "aqhi_color": "#D3D3D3",
+        "aqhi_category": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.05,
+          49.6667
+        ]
+      },
+      "properties": {
+        "station_name": "Stoughton",
+        "network": "SESAA",
+        "province": "SK",
+        "reading_date": "2026-12-11T12:00:00+00:00",
+        "source_url": "https://sesaa.ca/stoughton-air-quality/",
+        "NO": 0.2,
+        "NO2": 1.4,
+        "NOX": 1.7,
+        "SO2": 1.5,
+        "H2S": 0.4,
+        "PM2.5": 3.3,
+        "TEMP": -3.4,
+        "WS": 1.8,
+        "WD": 252.9,
+        "RH": 81.9,
+        "AP": 923.0,
+        "AQI": 3.0,
+        "aqhi_display": null,
+        "aqhi_color": "#D3D3D3",
+        "aqhi_category": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.5333,
+          49.1333
+        ]
+      },
+      "properties": {
+        "station_name": "Torquay",
+        "network": "SESAA",
+        "province": "SK",
+        "reading_date": "2026-12-11T12:00:00+00:00",
+        "source_url": "https://sesaa.ca/torquay-air-quality/",
+        "SO2": 0.4,
+        "H2S": -1.3,
+        "PM2.5": 2.3,
+        "TEMP": 0.5,
+        "WS": 3.8,
+        "WD": 219.4,
+        "RH": 72.3,
+        "AP": 927.3,
+        "AQI": 2.0,
+        "aqhi_display": null,
+        "aqhi_color": "#D3D3D3",
+        "aqhi_category": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.9667,
+          49.6667
+        ]
+      },
+      "properties": {
+        "station_name": "Wauchope",
+        "network": "SESAA",
+        "province": "SK",
+        "reading_date": "2026-12-11T12:00:00+00:00",
+        "source_url": "https://sesaa.ca/wauchope-air-quality/",
+        "SO2": 3.6,
+        "H2S": 0.4,
+        "PM2.5": 5.0,
+        "AQI": 4.0,
+        "aqhi_display": null,
+        "aqhi_color": "#D3D3D3",
+        "aqhi_category": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.85,
+          49.6608
+        ]
+      },
+      "properties": {
+        "station_name": "Weyburn",
+        "network": "SESAA",
+        "province": "SK",
+        "reading_date": "2026-12-11T12:00:00+00:00",
+        "source_url": "https://sesaa.ca/weyburn-air-quality/",
+        "NO": -0.4,
+        "NO2": -0.3,
+        "NOX": -0.7,
+        "SO2": 2.6,
+        "H2S": 0.7,
+        "PM2.5": 1.8,
+        "WS": 1.8,
+        "WD": 207.0,
+        "AP": 68.9,
+        "AQI": 4.0,
+        "aqhi_display": null,
+        "aqhi_color": "#D3D3D3",
+        "aqhi_category": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.50604,
+          50.453414
+        ]
+      },
+      "properties": {
+        "station_name": "East Regina",
+        "network": "GPAZ",
+        "province": "SK",
+        "reading_date": "2026-12-11T12:00:00+00:00",
+        "source_url": "https://www.gpaz.org/airquality/airqualityCB.php?CB=EastRegina",
+        "NO": 0.0,
+        "NO2": 2.4,
+        "NOX": 2.3,
+        "SO2": 1.7,
+        "H2S": 0.0,
+        "O3": 13.6,
+        "PM2.5": 1.0,
+        "TEMP": -1.41,
+        "WS": 3.0,
+        "WD": 144.0,
+        "RH": 83.9,
+        "AP": 0.0,
+        "PRE": 0.0,
+        "AQHI_calc": 0.96,
+        "aqhi_display": 1,
+        "aqhi_color": "#01cbff",
+        "aqhi_category": "Low"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -108.4307,
           54.1252
         ]
@@ -30,276 +363,8 @@
         "AQHI_calc": 1.17,
         "aqhi_display": 1,
         "aqhi_color": "#01cbff",
-        "aqhi_category": "Low"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -106.4,
-          52.2667
-        ]
-      },
-      "properties": {
-        "station_name": "Clavet",
-        "network": "WYAMZ",
-        "province": "SK",
-        "reading_date": "2026-12-11T10:00:00+00:00",
-        "source_url": "https://wyamz.ca/clavet-air-quality/",
-        "NO": 0.7,
-        "NO2": 1.7,
-        "NOX": 2.3,
-        "O3": 25.8,
-        "PM2.5": 1.0,
-        "TEMP": 1.9,
-        "WS": 1.2,
-        "WD": 174.1,
-        "RH": 69.4,
-        "AP": 928.1,
-        "AQI": 13.0,
-        "AQHI_calc": 1.59,
-        "aqhi_display": 2,
-        "aqhi_color": "#0099cb",
-        "aqhi_category": "Low"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -109.3106,
-          53.0961
-        ]
-      },
-      "properties": {
-        "station_name": "Maidstone",
-        "network": "WYAMZ",
-        "province": "SK",
-        "reading_date": "2026-12-11T10:00:00+00:00",
-        "source_url": "https://wyamz.ca/maidstone-air-quality/",
-        "SO2": 0.46,
-        "H2S": 0.94,
-        "TEMP": -5.16,
-        "WS": 0.26,
-        "WD": 262.19,
-        "RH": 79.22,
-        "AP": 921.22,
-        "aqhi_display": null,
-        "aqhi_color": "#D3D3D3",
-        "aqhi_category": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -109.1333,
-          51.9167
-        ]
-      },
-      "properties": {
-        "station_name": "Kerrobert",
-        "network": "WYAMZ",
-        "province": "SK",
-        "reading_date": "2026-12-11T10:00:00+00:00",
-        "source_url": "https://wyamz.ca/kindersley-air-quality/",
-        "SO2": 0.1,
-        "H2S": 0.6,
-        "PM2.5": 3.0,
-        "TEMP": 4.0,
-        "WS": 3.1,
-        "WD": 255.3,
-        "RH": 64.8,
-        "AP": 906.6,
-        "AQI": 3.0,
-        "aqhi_display": null,
-        "aqhi_color": "#D3D3D3",
-        "aqhi_category": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -102.0839,
-          50.6497
-        ]
-      },
-      "properties": {
-        "station_name": "Esterhazy",
-        "network": "SESAA",
-        "province": "SK",
-        "reading_date": "2026-12-11T08:00:00+00:00",
-        "source_url": "https://sesaa.ca/esterhazy-air-quality/",
-        "NO": 0.9,
-        "NO2": 5.7,
-        "NOX": 6.5,
-        "O3": 8.0,
-        "PM2.5": 4.2,
-        "TEMP": -4.0,
-        "WS": 1.6,
-        "WD": 70.4,
-        "RH": 83.0,
-        "AP": 936.2,
-        "AQI": 4.0,
-        "AQHI_calc": 1.14,
-        "aqhi_display": 1,
-        "aqhi_color": "#01cbff",
-        "aqhi_category": "Low"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -102.1667,
-          49.2333
-        ]
-      },
-      "properties": {
-        "station_name": "Oxbow",
-        "network": "SESAA",
-        "province": "SK",
-        "reading_date": "2026-12-11T08:00:00+00:00",
-        "source_url": "https://sesaa.ca/oxbow-air-quality/",
-        "NO": -0.2,
-        "NO2": 22.9,
-        "NOX": 22.7,
-        "SO2": 0.5,
-        "H2S": 0.8,
-        "PM2.5": 3.4,
-        "TEMP": 0.2,
-        "WS": 4.1,
-        "WD": 205.7,
-        "RH": 83.0,
-        "AP": 932.4,
-        "AQI": 5.0,
-        "aqhi_display": null,
-        "aqhi_color": "#D3D3D3",
-        "aqhi_category": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -103.5333,
-          49.1333
-        ]
-      },
-      "properties": {
-        "station_name": "Torquay",
-        "network": "SESAA",
-        "province": "SK",
-        "reading_date": "2026-12-11T08:00:00+00:00",
-        "source_url": "https://sesaa.ca/torquay-air-quality/",
-        "SO2": 0.6,
-        "H2S": -1.3,
-        "PM2.5": 3.2,
-        "TEMP": 1.5,
-        "WS": 2.9,
-        "WD": 221.3,
-        "RH": 73.3,
-        "AP": 930.2,
-        "AQI": 3.0,
-        "aqhi_display": null,
-        "aqhi_color": "#D3D3D3",
-        "aqhi_category": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -101.9667,
-          49.6667
-        ]
-      },
-      "properties": {
-        "station_name": "Wauchope",
-        "network": "SESAA",
-        "province": "SK",
-        "reading_date": "2026-12-11T08:00:00+00:00",
-        "source_url": "https://sesaa.ca/wauchope-air-quality/",
-        "SO2": 3.3,
-        "H2S": -0.3,
-        "PM2.5": 12.9,
-        "AQI": 11.0,
-        "aqhi_display": null,
-        "aqhi_color": "#D3D3D3",
-        "aqhi_category": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -103.85,
-          49.6608
-        ]
-      },
-      "properties": {
-        "station_name": "Weyburn",
-        "network": "SESAA",
-        "province": "SK",
-        "reading_date": "2026-12-11T08:00:00+00:00",
-        "source_url": "https://sesaa.ca/weyburn-air-quality/",
-        "NO": -0.2,
-        "NO2": 0.1,
-        "NOX": -0.1,
-        "SO2": 1.2,
-        "H2S": 0.4,
-        "PM2.5": 4.2,
-        "WS": 2.2,
-        "WD": 212.3,
-        "AP": 67.8,
-        "AQI": 3.0,
-        "aqhi_display": null,
-        "aqhi_color": "#D3D3D3",
-        "aqhi_category": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -104.50604,
-          50.453414
-        ]
-      },
-      "properties": {
-        "station_name": "East Regina",
-        "network": "GPAZ",
-        "province": "SK",
-        "reading_date": "2026-12-11T11:00:00+00:00",
-        "source_url": "https://www.gpaz.org/airquality/airqualityCB.php?CB=EastRegina",
-        "NO": 0.0,
-        "NO2": 1.3,
-        "NOX": 1.2,
-        "SO2": 1.7,
-        "H2S": 0.0,
-        "O3": 15.0,
-        "PM2.5": 1.0,
-        "TEMP": -0.97,
-        "WS": 3.3,
-        "WD": 147.0,
-        "RH": 83.7,
-        "AP": 0.0,
-        "PRE": 0.0,
-        "AQHI_calc": 1.01,
-        "aqhi_display": 1,
-        "aqhi_color": "#01cbff",
-        "aqhi_category": "Low"
+        "aqhi_category": "Low",
+        "held": true
       }
     }
   ]
