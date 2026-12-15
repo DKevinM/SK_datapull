@@ -6,6 +6,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -106.4,
+          52.2667
+        ]
+      },
+      "properties": {
+        "station_name": "Clavet",
+        "network": "WYAMZ",
+        "province": "SK",
+        "reading_date": "2026-12-15T07:00:00+00:00",
+        "source_url": "https://wyamz.ca/clavet-air-quality/",
+        "NO": 0.1,
+        "NO2": 6.2,
+        "NOX": 6.2,
+        "O3": 22.5,
+        "PM2.5": 2.0,
+        "TEMP": -10.8,
+        "WS": 1.9,
+        "WD": 31.1,
+        "RH": 81.4,
+        "AP": 941.8,
+        "AQI": 11.0,
+        "AQHI_calc": 2.07,
+        "aqhi_display": 2,
+        "aqhi_color": "#0099cb",
+        "aqhi_category": "Low"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -109.3106,
           53.0961
         ]
@@ -102,22 +134,22 @@
         "station_name": "East Regina",
         "network": "GPAZ",
         "province": "SK",
-        "reading_date": "2026-12-15T07:00:00+00:00",
+        "reading_date": "2026-12-15T08:00:00+00:00",
         "source_url": "https://www.gpaz.org/airquality/airqualityCB.php?CB=EastRegina",
         "NO": 0.0,
-        "NO2": 3.1,
-        "NOX": 3.1,
-        "SO2": 2.3,
+        "NO2": 2.9,
+        "NOX": 2.7,
+        "SO2": 1.9,
         "H2S": 0.0,
-        "O3": 20.4,
-        "PM2.5": 6.0,
-        "TEMP": -11.5,
-        "WS": 3.9,
-        "WD": 145.0,
-        "RH": 88.0,
+        "O3": 20.7,
+        "PM2.5": 5.3,
+        "TEMP": -11.7,
+        "WS": 3.7,
+        "WD": 136.0,
+        "RH": 87.9,
         "AP": 0.0,
         "PRE": 0.0,
-        "AQHI_calc": 1.69,
+        "AQHI_calc": 1.61,
         "aqhi_display": 2,
         "aqhi_color": "#0099cb",
         "aqhi_category": "Low"
@@ -152,39 +184,6 @@
         "AQHI_calc": 2.27,
         "aqhi_display": 2,
         "aqhi_color": "#0099cb",
-        "aqhi_category": "Low",
-        "held": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -106.4,
-          52.2667
-        ]
-      },
-      "properties": {
-        "station_name": "Clavet",
-        "network": "WYAMZ",
-        "province": "SK",
-        "reading_date": "2026-12-15T05:00:00+00:00",
-        "source_url": "https://wyamz.ca/clavet-air-quality/",
-        "NO": 0.3,
-        "NO2": 8.5,
-        "NOX": 8.7,
-        "O3": 19.4,
-        "PM2.5": 18.3,
-        "TEMP": -11.6,
-        "WS": 2.2,
-        "WD": 19.0,
-        "RH": 81.2,
-        "AP": 943.9,
-        "AQI": 15.0,
-        "AQHI_calc": 3.49,
-        "aqhi_display": 3,
-        "aqhi_color": "#016797",
         "aqhi_category": "Low",
         "held": true
       }
