@@ -13,16 +13,16 @@
       "properties": {
         "sensor_index": 266614,
         "name": "Pit 8 PRM2(new2025)",
-        "pm25": 2.1153846153846154,
-        "pm_raw": 3.3,
-        "pm_corrected_original": 2.1153846153846154,
-        "pm_corrected_clean": 2.1153846153846154,
+        "pm25": 1.9871794871794872,
+        "pm_raw": 3.1,
+        "pm_corrected_original": 1.9871794871794872,
+        "pm_corrected_clean": 1.9871794871794872,
         "humidity": 100.0,
         "method": "min_ab",
         "quality_flag": "channel_disagreement_lower_used|high_rh",
         "use_for_map": true,
         "use_for_model": false,
-        "last_seen": "2026-12-16 04:59:05 AM",
+        "last_seen": "2026-12-16 05:31:05 AM",
         "eAQHI": 1
       }
     },
@@ -47,7 +47,7 @@
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:13 AM",
+        "last_seen": "2026-12-16 05:32:13 AM",
         "eAQHI": 1
       }
     },
@@ -67,12 +67,12 @@
         "pm_raw": 0.0,
         "pm_corrected_original": 0.0,
         "pm_corrected_clean": 0.0,
-        "humidity": 61.0,
+        "humidity": 58.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:38 AM",
+        "last_seen": "2026-12-16 05:32:39 AM",
         "eAQHI": 1
       }
     },
@@ -92,12 +92,12 @@
         "pm_raw": 0.0,
         "pm_corrected_original": 0.0,
         "pm_corrected_clean": 0.0,
-        "humidity": 60.0,
+        "humidity": 63.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:30 AM",
+        "last_seen": "2026-12-16 05:32:30 AM",
         "eAQHI": 1
       }
     },
@@ -117,12 +117,12 @@
         "pm_raw": 0.0,
         "pm_corrected_original": 0.0,
         "pm_corrected_clean": 0.0,
-        "humidity": 61.0,
+        "humidity": 59.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:38 AM",
+        "last_seen": "2026-12-16 05:32:38 AM",
         "eAQHI": 1
       }
     },
@@ -138,16 +138,16 @@
       "properties": {
         "sensor_index": 271795,
         "name": "Tompkins School",
-        "pm25": 0.03793225123500353,
-        "pm_raw": 0.05,
-        "pm_corrected_original": 0.03793225123500353,
-        "pm_corrected_clean": 0.03793225123500353,
-        "humidity": 57.0,
+        "pm25": 0.0,
+        "pm_raw": 0.0,
+        "pm_corrected_original": 0.0,
+        "pm_corrected_clean": 0.0,
+        "humidity": 56.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:00:10 AM",
+        "last_seen": "2026-12-16 05:32:10 AM",
         "eAQHI": 1
       }
     },
@@ -172,7 +172,7 @@
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:32 AM",
+        "last_seen": "2026-12-16 05:31:32 AM",
         "eAQHI": 1
       }
     },
@@ -192,12 +192,12 @@
         "pm_raw": 0.0,
         "pm_corrected_original": 0.0,
         "pm_corrected_clean": 0.0,
-        "humidity": 63.0,
+        "humidity": 64.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:38 AM",
+        "last_seen": "2026-12-16 05:31:38 AM",
         "eAQHI": 1
       }
     },
@@ -222,7 +222,7 @@
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:44 AM",
+        "last_seen": "2026-12-16 05:31:43 AM",
         "eAQHI": 1
       }
     },
@@ -242,12 +242,12 @@
         "pm_raw": 0.0,
         "pm_corrected_original": 0.0,
         "pm_corrected_clean": 0.0,
-        "humidity": 51.0,
+        "humidity": 49.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:02 AM",
+        "last_seen": "2026-12-16 05:31:03 AM",
         "eAQHI": 1
       }
     },
@@ -272,7 +272,7 @@
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:26 AM",
+        "last_seen": "2026-12-16 05:31:26 AM",
         "eAQHI": 1
       }
     },
@@ -297,7 +297,7 @@
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:14 AM",
+        "last_seen": "2026-12-16 05:31:14 AM",
         "eAQHI": 1
       }
     },
@@ -322,7 +322,7 @@
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:20 AM",
+        "last_seen": "2026-12-16 05:31:20 AM",
         "eAQHI": 1
       }
     },
@@ -347,7 +347,7 @@
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:33 AM",
+        "last_seen": "2026-12-16 05:32:34 AM",
         "eAQHI": 1
       }
     },
@@ -372,7 +372,7 @@
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:25 AM",
+        "last_seen": "2026-12-16 05:32:25 AM",
         "eAQHI": 1
       }
     },
@@ -388,16 +388,16 @@
       "properties": {
         "sensor_index": 273093,
         "name": "Eastend School",
-        "pm25": 0.04151291512915129,
-        "pm_raw": 0.05,
-        "pm_corrected_original": 0.04151291512915129,
-        "pm_corrected_clean": 0.04151291512915129,
-        "humidity": 46.0,
+        "pm25": 0.0,
+        "pm_raw": 0.0,
+        "pm_corrected_original": 0.0,
+        "pm_corrected_clean": 0.0,
+        "humidity": 48.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:46 AM",
+        "last_seen": "2026-12-16 05:31:46 AM",
         "eAQHI": 1
       }
     },
@@ -417,12 +417,12 @@
         "pm_raw": 0.0,
         "pm_corrected_original": 0.0,
         "pm_corrected_clean": 0.0,
-        "humidity": 64.0,
+        "humidity": 66.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:18 AM",
+        "last_seen": "2026-12-16 05:31:18 AM",
         "eAQHI": 1
       }
     },
@@ -447,7 +447,7 @@
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 04:59:40 AM",
+        "last_seen": "2026-12-16 05:31:40 AM",
         "eAQHI": 1
       }
     },
@@ -467,12 +467,12 @@
         "pm_raw": 0.0,
         "pm_corrected_original": 0.0,
         "pm_corrected_clean": 0.0,
-        "humidity": 60.0,
+        "humidity": 57.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:06 AM",
+        "last_seen": "2026-12-16 05:32:06 AM",
         "eAQHI": 1
       }
     },
@@ -488,16 +488,16 @@
       "properties": {
         "sensor_index": 273097,
         "name": "Consul School",
-        "pm25": 0.35714285714285715,
-        "pm_raw": 0.45,
-        "pm_corrected_original": 0.35714285714285715,
-        "pm_corrected_clean": 0.35714285714285715,
-        "humidity": 52.0,
+        "pm25": 0.11702849389416554,
+        "pm_raw": 0.15,
+        "pm_corrected_original": 0.11702849389416554,
+        "pm_corrected_clean": 0.11702849389416554,
+        "humidity": 54.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:17 AM",
+        "last_seen": "2026-12-16 05:31:18 AM",
         "eAQHI": 1
       }
     },
@@ -517,12 +517,12 @@
         "pm_raw": 0.0,
         "pm_corrected_original": 0.0,
         "pm_corrected_clean": 0.0,
-        "humidity": 48.0,
+        "humidity": 49.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:45 AM",
+        "last_seen": "2026-12-16 05:32:45 AM",
         "eAQHI": 1
       }
     },
@@ -538,16 +538,16 @@
       "properties": {
         "sensor_index": 278055,
         "name": "Aberdeen",
-        "pm25": 0.06410256410256411,
-        "pm_raw": 0.1,
-        "pm_corrected_original": 0.06410256410256411,
-        "pm_corrected_clean": 0.06410256410256411,
+        "pm25": 0.09615384615384616,
+        "pm_raw": 0.15000000000000002,
+        "pm_corrected_original": 0.09615384615384616,
+        "pm_corrected_clean": 0.09615384615384616,
         "humidity": 72.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:52 AM",
+        "last_seen": "2026-12-16 05:31:52 AM",
         "eAQHI": 1
       }
     },
@@ -563,16 +563,16 @@
       "properties": {
         "sensor_index": 279087,
         "name": "Avonlea",
-        "pm25": 0.0812619502868069,
-        "pm_raw": 0.1,
-        "pm_corrected_original": 0.0812619502868069,
-        "pm_corrected_clean": 0.0812619502868069,
-        "humidity": 49.0,
+        "pm25": 0.040931989924433254,
+        "pm_raw": 0.05,
+        "pm_corrected_original": 0.040931989924433254,
+        "pm_corrected_clean": 0.040931989924433254,
+        "humidity": 48.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:00:46 AM",
+        "last_seen": "2026-12-16 05:32:46 AM",
         "eAQHI": 1
       }
     },
@@ -588,16 +588,16 @@
       "properties": {
         "sensor_index": 280276,
         "name": "Olive Grove, Regina SK",
-        "pm25": 0.0906735751295337,
-        "pm_raw": 0.1,
-        "pm_corrected_original": 0.0906735751295337,
-        "pm_corrected_clean": 0.0906735751295337,
+        "pm25": 0.04533678756476685,
+        "pm_raw": 0.05,
+        "pm_corrected_original": 0.04533678756476685,
+        "pm_corrected_clean": 0.04533678756476685,
         "humidity": 13.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:03 AM",
+        "last_seen": "2026-12-16 05:31:03 AM",
         "eAQHI": 1
       }
     },
@@ -613,16 +613,16 @@
       "properties": {
         "sensor_index": 280344,
         "name": "Holy Trinity Catholic School Division Board Office",
-        "pm25": 0.04285299244625218,
+        "pm25": 0.04310344827586207,
         "pm_raw": 0.05,
-        "pm_corrected_original": 0.04285299244625218,
-        "pm_corrected_clean": 0.04285299244625218,
-        "humidity": 41.0,
+        "pm_corrected_original": 0.04310344827586207,
+        "pm_corrected_clean": 0.04310344827586207,
+        "humidity": 40.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:38 AM",
+        "last_seen": "2026-12-16 05:31:38 AM",
         "eAQHI": 1
       }
     },
@@ -642,12 +642,12 @@
         "pm_raw": null,
         "pm_corrected_original": null,
         "pm_corrected_clean": null,
-        "humidity": 27.0,
+        "humidity": 28.0,
         "method": "extreme_diff",
         "quality_flag": "missing_pm",
         "use_for_map": false,
         "use_for_model": false,
-        "last_seen": "2026-12-16 05:01:12 AM",
+        "last_seen": "2026-12-16 05:31:12 AM",
         "eAQHI": null
       }
     },
@@ -663,16 +663,16 @@
       "properties": {
         "sensor_index": 284246,
         "name": "#4 Exploration",
-        "pm25": 2.1728971962616823,
-        "pm_raw": 3.1,
-        "pm_corrected_original": 2.1728971962616823,
-        "pm_corrected_clean": 2.1728971962616823,
-        "humidity": 64.0,
+        "pm25": 1.5349117174959872,
+        "pm_raw": 2.25,
+        "pm_corrected_original": 1.5349117174959872,
+        "pm_corrected_clean": 1.5349117174959872,
+        "humidity": 66.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:20 AM",
+        "last_seen": "2026-12-16 05:30:20 AM",
         "eAQHI": 1
       }
     },
@@ -688,16 +688,16 @@
       "properties": {
         "sensor_index": 284296,
         "name": "#2_Comms Tower Sea Can",
-        "pm25": 3.455882352941177,
-        "pm_raw": 4.7,
-        "pm_corrected_original": 3.455882352941177,
-        "pm_corrected_clean": 3.455882352941177,
-        "humidity": 60.0,
+        "pm25": 2.875095932463546,
+        "pm_raw": 4.050000000000001,
+        "pm_corrected_original": 2.875095932463546,
+        "pm_corrected_clean": 2.875095932463546,
+        "humidity": 63.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:03 AM",
+        "last_seen": "2026-12-16 05:31:03 AM",
         "eAQHI": 1
       }
     },
@@ -722,7 +722,7 @@
         "quality_flag": "high_rh",
         "use_for_map": true,
         "use_for_model": false,
-        "last_seen": "2026-12-16 05:02:34 AM",
+        "last_seen": "2026-12-16 05:32:32 AM",
         "eAQHI": 1
       }
     },
@@ -738,16 +738,16 @@
       "properties": {
         "sensor_index": 288558,
         "name": "Whitecap Dakota Nation",
-        "pm25": 0.14865844815083393,
-        "pm_raw": 0.2,
-        "pm_corrected_original": 0.14865844815083393,
-        "pm_corrected_clean": 0.14865844815083393,
-        "humidity": 59.0,
+        "pm25": 0.11029411764705885,
+        "pm_raw": 0.15000000000000002,
+        "pm_corrected_original": 0.11029411764705885,
+        "pm_corrected_clean": 0.11029411764705885,
+        "humidity": 60.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:24 AM",
+        "last_seen": "2026-12-16 05:32:24 AM",
         "eAQHI": 1
       }
     },
@@ -763,16 +763,16 @@
       "properties": {
         "sensor_index": 288554,
         "name": "Kinistin Saulteaux Nation",
-        "pm25": 0.3205128205128205,
-        "pm_raw": 0.5,
-        "pm_corrected_original": 0.3205128205128205,
-        "pm_corrected_clean": 0.3205128205128205,
-        "humidity": 72.0,
+        "pm25": 0.608974358974359,
+        "pm_raw": 0.9500000000000001,
+        "pm_corrected_original": 0.608974358974359,
+        "pm_corrected_clean": 0.608974358974359,
+        "humidity": 73.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:00 AM",
+        "last_seen": "2026-12-16 05:31:01 AM",
         "eAQHI": 1
       }
     },
@@ -788,16 +788,16 @@
       "properties": {
         "sensor_index": 291698,
         "name": "Muskoday First Nation",
-        "pm25": 2.067757009345794,
-        "pm_raw": 2.95,
-        "pm_corrected_original": 2.067757009345794,
-        "pm_corrected_clean": 2.067757009345794,
-        "humidity": 64.0,
+        "pm25": 2.1096837944664033,
+        "pm_raw": 3.0500000000000003,
+        "pm_corrected_original": 2.1096837944664033,
+        "pm_corrected_clean": 2.1096837944664033,
+        "humidity": 65.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:02 AM",
+        "last_seen": "2026-12-16 05:31:02 AM",
         "eAQHI": 1
       }
     },
@@ -813,16 +813,16 @@
       "properties": {
         "sensor_index": 31411,
         "name": "SPSA Radio Technical Services",
-        "pm25": 0.8974358974358974,
-        "pm_raw": 1.4,
-        "pm_corrected_original": 0.8974358974358974,
-        "pm_corrected_clean": 0.8974358974358974,
-        "humidity": 85.0,
+        "pm25": 0.7692307692307693,
+        "pm_raw": 1.2000000000000002,
+        "pm_corrected_original": 0.7692307692307693,
+        "pm_corrected_clean": 0.7692307692307693,
+        "humidity": 83.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:39 AM",
+        "last_seen": "2026-12-16 05:31:39 AM",
         "eAQHI": 1
       }
     },
@@ -838,16 +838,16 @@
       "properties": {
         "sensor_index": 35205,
         "name": "Indian Head",
-        "pm25": 0.894039735099338,
-        "pm_raw": 1.35,
-        "pm_corrected_original": 0.894039735099338,
-        "pm_corrected_clean": 0.894039735099338,
-        "humidity": 68.0,
+        "pm25": 0.5715158924205379,
+        "pm_raw": 0.85,
+        "pm_corrected_original": 0.5715158924205379,
+        "pm_corrected_clean": 0.5715158924205379,
+        "humidity": 67.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:19 AM",
+        "last_seen": "2026-12-16 05:32:20 AM",
         "eAQHI": 1
       }
     },
@@ -867,12 +867,12 @@
         "pm_raw": 0.0,
         "pm_corrected_original": 0.0,
         "pm_corrected_clean": 0.0,
-        "humidity": 59.0,
+        "humidity": 58.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:53 AM",
+        "last_seen": "2026-12-16 05:31:53 AM",
         "eAQHI": 1
       }
     },
@@ -888,16 +888,16 @@
       "properties": {
         "sensor_index": 39067,
         "name": "Flying Dust First Nation - MLTC",
-        "pm25": 3.3455882352941178,
-        "pm_raw": 4.55,
-        "pm_corrected_original": 3.3455882352941178,
-        "pm_corrected_clean": 3.3455882352941178,
+        "pm25": 3.5661764705882355,
+        "pm_raw": 4.85,
+        "pm_corrected_original": 3.5661764705882355,
+        "pm_corrected_clean": 3.5661764705882355,
         "humidity": 60.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:41 AM",
+        "last_seen": "2026-12-16 05:32:41 AM",
         "eAQHI": 1
       }
     },
@@ -913,16 +913,16 @@
       "properties": {
         "sensor_index": 301939,
         "name": "YTC ",
-        "pm25": 3.4294871794871793,
-        "pm_raw": 5.35,
-        "pm_corrected_original": 3.4294871794871793,
-        "pm_corrected_clean": 3.4294871794871793,
-        "humidity": 74.0,
+        "pm25": 3.1730769230769225,
+        "pm_raw": 4.949999999999999,
+        "pm_corrected_original": 3.1730769230769225,
+        "pm_corrected_clean": 3.1730769230769225,
+        "humidity": 73.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:00 AM",
+        "last_seen": "2026-12-16 05:31:01 AM",
         "eAQHI": 1
       }
     },
@@ -938,16 +938,16 @@
       "properties": {
         "sensor_index": 304766,
         "name": "Saskatoon Rugby Club",
-        "pm25": 0.08413461538461539,
-        "pm_raw": 0.1,
-        "pm_corrected_original": 0.08413461538461539,
-        "pm_corrected_clean": 0.08413461538461539,
+        "pm25": 0.1262019230769231,
+        "pm_raw": 0.15000000000000002,
+        "pm_corrected_original": 0.1262019230769231,
+        "pm_corrected_clean": 0.1262019230769231,
         "humidity": 44.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:25 AM",
+        "last_seen": "2026-12-16 05:32:26 AM",
         "eAQHI": 1
       }
     },
@@ -972,7 +972,7 @@
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:44 AM",
+        "last_seen": "2026-12-16 05:32:44 AM",
         "eAQHI": 1
       }
     },
@@ -997,7 +997,7 @@
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:12 AM",
+        "last_seen": "2026-12-16 05:32:10 AM",
         "eAQHI": 1
       }
     },
@@ -1013,16 +1013,16 @@
       "properties": {
         "sensor_index": 80129,
         "name": "Stanley Mission",
-        "pm25": 6.036308623298033,
-        "pm_raw": 8.399999999999999,
-        "pm_corrected_original": 6.036308623298033,
-        "pm_corrected_clean": 6.036308623298033,
-        "humidity": 62.0,
+        "pm25": 4.330391404451266,
+        "pm_raw": 6.1,
+        "pm_corrected_original": 4.330391404451266,
+        "pm_corrected_clean": 4.330391404451266,
+        "humidity": 63.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:57 AM",
+        "last_seen": "2026-12-16 05:31:57 AM",
         "eAQHI": 1
       }
     },
@@ -1038,16 +1038,16 @@
       "properties": {
         "sensor_index": 80139,
         "name": "La Plonge - ERFN - MLTC Monitor",
-        "pm25": 0.18582306018854242,
-        "pm_raw": 0.25,
-        "pm_corrected_original": 0.18582306018854242,
-        "pm_corrected_clean": 0.18582306018854242,
-        "humidity": 59.0,
+        "pm25": 0.2628755364806867,
+        "pm_raw": 0.35,
+        "pm_corrected_original": 0.2628755364806867,
+        "pm_corrected_clean": 0.2628755364806867,
+        "humidity": 58.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:52 AM",
+        "last_seen": "2026-12-16 05:31:52 AM",
         "eAQHI": 1
       }
     },
@@ -1063,16 +1063,16 @@
       "properties": {
         "sensor_index": 80157,
         "name": "Pelican Narrows",
-        "pm25": 2.1927121102248006,
-        "pm_raw": 2.95,
-        "pm_corrected_original": 2.1927121102248006,
-        "pm_corrected_clean": 2.1927121102248006,
-        "humidity": 59.0,
+        "pm25": 1.985294117647059,
+        "pm_raw": 2.7,
+        "pm_corrected_original": 1.985294117647059,
+        "pm_corrected_clean": 1.985294117647059,
+        "humidity": 60.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:00:55 AM",
+        "last_seen": "2026-12-16 05:32:54 AM",
         "eAQHI": 1
       }
     },
@@ -1088,16 +1088,16 @@
       "properties": {
         "sensor_index": 80169,
         "name": "Stony Rapids SPSA",
-        "pm25": 0.36290322580645157,
-        "pm_raw": 0.44999999999999996,
-        "pm_corrected_original": 0.36290322580645157,
-        "pm_corrected_clean": 0.36290322580645157,
+        "pm25": 0.282258064516129,
+        "pm_raw": 0.35,
+        "pm_corrected_original": 0.282258064516129,
+        "pm_corrected_clean": 0.282258064516129,
         "humidity": null,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:37 AM",
+        "last_seen": "2026-12-16 05:32:37 AM",
         "eAQHI": 1
       }
     },
@@ -1113,16 +1113,16 @@
       "properties": {
         "sensor_index": 80173,
         "name": "Sucker River",
-        "pm25": 0.4487179487179487,
-        "pm_raw": 0.7,
-        "pm_corrected_original": 0.4487179487179487,
-        "pm_corrected_clean": 0.4487179487179487,
-        "humidity": 91.0,
+        "pm25": 0.6089743589743589,
+        "pm_raw": 0.95,
+        "pm_corrected_original": 0.6089743589743589,
+        "pm_corrected_clean": 0.6089743589743589,
+        "humidity": 92.0,
         "method": "avg",
         "quality_flag": "high_rh",
         "use_for_map": true,
         "use_for_model": false,
-        "last_seen": "2026-12-16 05:02:18 AM",
+        "last_seen": "2026-12-16 05:32:18 AM",
         "eAQHI": 1
       }
     },
@@ -1138,16 +1138,16 @@
       "properties": {
         "sensor_index": 80181,
         "name": "Southend Health Centre Suite ^",
-        "pm25": 2.620967741935484,
-        "pm_raw": 3.25,
-        "pm_corrected_original": 2.620967741935484,
-        "pm_corrected_clean": 2.620967741935484,
+        "pm25": 2.661290322580645,
+        "pm_raw": 3.3,
+        "pm_corrected_original": 2.661290322580645,
+        "pm_corrected_clean": 2.661290322580645,
         "humidity": null,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:37 AM",
+        "last_seen": "2026-12-16 05:32:37 AM",
         "eAQHI": 1
       }
     },
@@ -1163,16 +1163,16 @@
       "properties": {
         "sensor_index": 83945,
         "name": "Warman",
-        "pm25": 0.3205128205128205,
-        "pm_raw": 0.5,
-        "pm_corrected_original": 0.3205128205128205,
-        "pm_corrected_clean": 0.3205128205128205,
+        "pm25": 0.28846153846153844,
+        "pm_raw": 0.44999999999999996,
+        "pm_corrected_original": 0.28846153846153844,
+        "pm_corrected_clean": 0.28846153846153844,
         "humidity": 100.0,
         "method": "avg",
         "quality_flag": "high_rh",
         "use_for_map": true,
         "use_for_model": false,
-        "last_seen": "2026-12-16 05:01:59 AM",
+        "last_seen": "2026-12-16 05:31:58 AM",
         "eAQHI": 1
       }
     },
@@ -1188,16 +1188,16 @@
       "properties": {
         "sensor_index": 83949,
         "name": "Martensville",
-        "pm25": 2.4901185770750986,
-        "pm_raw": 3.6,
-        "pm_corrected_original": 2.4901185770750986,
-        "pm_corrected_clean": 2.4901185770750986,
+        "pm25": 2.7322134387351777,
+        "pm_raw": 3.9499999999999997,
+        "pm_corrected_original": 2.7322134387351777,
+        "pm_corrected_clean": 2.7322134387351777,
         "humidity": 65.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:58 AM",
+        "last_seen": "2026-12-16 05:31:59 AM",
         "eAQHI": 1
       }
     },
@@ -1222,7 +1222,7 @@
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:00:51 AM",
+        "last_seen": "2026-12-16 05:32:51 AM",
         "eAQHI": 1
       }
     },
@@ -1247,7 +1247,7 @@
         "quality_flag": "missing_pm",
         "use_for_map": false,
         "use_for_model": false,
-        "last_seen": "2026-12-16 05:01:54 AM",
+        "last_seen": "2026-12-16 05:31:54 AM",
         "eAQHI": null
       }
     },
@@ -1263,16 +1263,16 @@
       "properties": {
         "sensor_index": 132901,
         "name": "Weyburn Arenas",
-        "pm25": 0.4969301611665387,
-        "pm_raw": 0.7,
-        "pm_corrected_original": 0.4969301611665387,
-        "pm_corrected_clean": 0.4969301611665387,
-        "humidity": 63.0,
+        "pm25": 0.39523449319213316,
+        "pm_raw": 0.55,
+        "pm_corrected_original": 0.39523449319213316,
+        "pm_corrected_clean": 0.39523449319213316,
+        "humidity": 62.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:09 AM",
+        "last_seen": "2026-12-16 05:31:09 AM",
         "eAQHI": 1
       }
     },
@@ -1292,12 +1292,12 @@
         "pm_raw": 0.0,
         "pm_corrected_original": 0.0,
         "pm_corrected_clean": 0.0,
-        "humidity": 62.0,
+        "humidity": 61.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:39 AM",
+        "last_seen": "2026-12-16 05:32:39 AM",
         "eAQHI": 1
       }
     },
@@ -1322,7 +1322,7 @@
         "quality_flag": "missing_pm",
         "use_for_map": false,
         "use_for_model": false,
-        "last_seen": "2026-12-16 05:01:38 AM",
+        "last_seen": "2026-12-16 05:31:38 AM",
         "eAQHI": null
       }
     },
@@ -1347,7 +1347,7 @@
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:30 AM",
+        "last_seen": "2026-12-16 05:31:31 AM",
         "eAQHI": 1
       }
     },
@@ -1363,16 +1363,16 @@
       "properties": {
         "sensor_index": 143522,
         "name": "Saskatoon French School",
-        "pm25": 0.26552575864502465,
-        "pm_raw": 0.35,
-        "pm_corrected_original": 0.26552575864502465,
-        "pm_corrected_clean": 0.26552575864502465,
-        "humidity": 57.0,
+        "pm25": 0.4596100278551532,
+        "pm_raw": 0.6,
+        "pm_corrected_original": 0.4596100278551532,
+        "pm_corrected_clean": 0.4596100278551532,
+        "humidity": 56.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:19 AM",
+        "last_seen": "2026-12-16 05:32:19 AM",
         "eAQHI": 1
       }
     },
@@ -1388,16 +1388,16 @@
       "properties": {
         "sensor_index": 145074,
         "name": "Dalmeny Downtown",
-        "pm25": 0.5798555377207063,
-        "pm_raw": 0.8500000000000001,
-        "pm_corrected_original": 0.5798555377207063,
-        "pm_corrected_clean": 0.5798555377207063,
-        "humidity": 66.0,
+        "pm25": 0.6308411214953271,
+        "pm_raw": 0.9,
+        "pm_corrected_original": 0.6308411214953271,
+        "pm_corrected_clean": 0.6308411214953271,
+        "humidity": 64.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:41 AM",
+        "last_seen": "2026-12-16 05:32:41 AM",
         "eAQHI": 1
       }
     },
@@ -1413,16 +1413,16 @@
       "properties": {
         "sensor_index": 151158,
         "name": "Goodwater Field Office",
-        "pm25": 12.511682242990654,
-        "pm_raw": 17.85,
-        "pm_corrected_original": 12.511682242990654,
-        "pm_corrected_clean": 12.511682242990654,
-        "humidity": 64.0,
+        "pm25": 12.683434190620272,
+        "pm_raw": 17.65,
+        "pm_corrected_original": 12.683434190620272,
+        "pm_corrected_clean": 12.683434190620272,
+        "humidity": 62.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:27 AM",
+        "last_seen": "2026-12-16 05:31:27 AM",
         "eAQHI": 2
       }
     },
@@ -1438,16 +1438,16 @@
       "properties": {
         "sensor_index": 152154,
         "name": "Mosaic Stadium",
-        "pm25": 1.25,
-        "pm_raw": 1.7,
-        "pm_corrected_original": 1.25,
-        "pm_corrected_clean": 1.25,
-        "humidity": 60.0,
+        "pm25": 2.7501812907904277,
+        "pm_raw": 3.7,
+        "pm_corrected_original": 2.7501812907904277,
+        "pm_corrected_clean": 2.7501812907904277,
+        "humidity": 59.0,
         "method": "min_ab",
         "quality_flag": "channel_disagreement_lower_used",
         "use_for_map": true,
         "use_for_model": false,
-        "last_seen": "2026-12-16 05:01:29 AM",
+        "last_seen": "2026-12-16 05:31:29 AM",
         "eAQHI": 1
       }
     },
@@ -1463,16 +1463,16 @@
       "properties": {
         "sensor_index": 166031,
         "name": "Saskatoon Eastview",
-        "pm25": 0.8261802575107297,
-        "pm_raw": 1.1,
-        "pm_corrected_original": 0.8261802575107297,
-        "pm_corrected_clean": 0.8261802575107297,
+        "pm25": 0.9012875536480687,
+        "pm_raw": 1.2,
+        "pm_corrected_original": 0.9012875536480687,
+        "pm_corrected_clean": 0.9012875536480687,
         "humidity": 58.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:30 AM",
+        "last_seen": "2026-12-16 05:31:30 AM",
         "eAQHI": 1
       }
     },
@@ -1497,7 +1497,7 @@
         "quality_flag": "high_rh",
         "use_for_map": true,
         "use_for_model": false,
-        "last_seen": "2026-12-16 05:01:11 AM",
+        "last_seen": "2026-12-16 05:31:10 AM",
         "eAQHI": 1
       }
     },
@@ -1522,7 +1522,7 @@
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:11 AM",
+        "last_seen": "2026-12-16 05:31:14 AM",
         "eAQHI": 1
       }
     },
@@ -1538,16 +1538,16 @@
       "properties": {
         "sensor_index": 193110,
         "name": "Mosaic Stadium Upper Level",
-        "pm25": 0.3736162361623616,
-        "pm_raw": 0.44999999999999996,
-        "pm_corrected_original": 0.3736162361623616,
-        "pm_corrected_clean": 0.3736162361623616,
+        "pm25": 0.2490774907749078,
+        "pm_raw": 0.30000000000000004,
+        "pm_corrected_original": 0.2490774907749078,
+        "pm_corrected_clean": 0.2490774907749078,
         "humidity": 46.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:20 AM",
+        "last_seen": "2026-12-16 05:31:20 AM",
         "eAQHI": 1
       }
     },
@@ -1563,16 +1563,16 @@
       "properties": {
         "sensor_index": 195477,
         "name": "Colonsay",
-        "pm25": 2.2276853252647504,
-        "pm_raw": 3.0999999999999996,
-        "pm_corrected_original": 2.2276853252647504,
-        "pm_corrected_clean": 2.2276853252647504,
-        "humidity": 62.0,
-        "method": "avg",
-        "quality_flag": "valid",
+        "pm25": 0.4969301611665387,
+        "pm_raw": 0.7,
+        "pm_corrected_original": 0.4969301611665387,
+        "pm_corrected_clean": 0.4969301611665387,
+        "humidity": 63.0,
+        "method": "min_ab",
+        "quality_flag": "channel_disagreement_lower_used",
         "use_for_map": true,
-        "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:31 AM",
+        "use_for_model": false,
+        "last_seen": "2026-12-16 05:32:32 AM",
         "eAQHI": 1
       }
     },
@@ -1588,16 +1588,16 @@
       "properties": {
         "sensor_index": 195485,
         "name": "Blaine Lake",
-        "pm25": 0.03593040847201211,
-        "pm_raw": 0.05,
-        "pm_corrected_original": 0.03593040847201211,
-        "pm_corrected_clean": 0.03593040847201211,
+        "pm25": 0.07186081694402421,
+        "pm_raw": 0.1,
+        "pm_corrected_original": 0.07186081694402421,
+        "pm_corrected_clean": 0.07186081694402421,
         "humidity": 62.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:05 AM",
+        "last_seen": "2026-12-16 05:32:05 AM",
         "eAQHI": 1
       }
     },
@@ -1622,7 +1622,7 @@
         "quality_flag": "high_rh",
         "use_for_map": true,
         "use_for_model": false,
-        "last_seen": "2026-12-16 05:01:57 AM",
+        "last_seen": "2026-12-16 05:31:58 AM",
         "eAQHI": 1
       }
     },
@@ -1638,16 +1638,16 @@
       "properties": {
         "sensor_index": 195511,
         "name": "Hanley",
-        "pm25": 0.731357552581262,
-        "pm_raw": 0.9,
-        "pm_corrected_original": 0.731357552581262,
-        "pm_corrected_clean": 0.731357552581262,
+        "pm25": 0.20315487571701724,
+        "pm_raw": 0.25,
+        "pm_corrected_original": 0.20315487571701724,
+        "pm_corrected_clean": 0.20315487571701724,
         "humidity": 49.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:29 AM",
+        "last_seen": "2026-12-16 05:32:32 AM",
         "eAQHI": 1
       }
     },
@@ -1663,16 +1663,16 @@
       "properties": {
         "sensor_index": 195555,
         "name": "Rosthern Community School",
-        "pm25": 3.0769230769230766,
-        "pm_raw": 4.8,
-        "pm_corrected_original": 3.0769230769230766,
-        "pm_corrected_clean": 3.0769230769230766,
+        "pm25": 3.0448717948717947,
+        "pm_raw": 4.75,
+        "pm_corrected_original": 3.0448717948717947,
+        "pm_corrected_clean": 3.0448717948717947,
         "humidity": 100.0,
         "method": "avg",
         "quality_flag": "high_rh",
         "use_for_map": true,
         "use_for_model": false,
-        "last_seen": "2026-12-16 05:01:47 AM",
+        "last_seen": "2026-12-16 05:31:47 AM",
         "eAQHI": 1
       }
     },
@@ -1688,16 +1688,16 @@
       "properties": {
         "sensor_index": 196017,
         "name": "Wildwood",
-        "pm25": 0.30042918454935624,
-        "pm_raw": 0.4,
-        "pm_corrected_original": 0.30042918454935624,
-        "pm_corrected_clean": 0.30042918454935624,
+        "pm25": 0.37553648068669526,
+        "pm_raw": 0.5,
+        "pm_corrected_original": 0.37553648068669526,
+        "pm_corrected_clean": 0.37553648068669526,
         "humidity": 58.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:24 AM",
+        "last_seen": "2026-12-16 05:32:24 AM",
         "eAQHI": 1
       }
     },
@@ -1713,16 +1713,16 @@
       "properties": {
         "sensor_index": 196429,
         "name": "All Saints Catholic School",
-        "pm25": 1.6532258064516128,
-        "pm_raw": 2.05,
-        "pm_corrected_original": 1.6532258064516128,
-        "pm_corrected_clean": 1.6532258064516128,
+        "pm25": 2.540322580645161,
+        "pm_raw": 3.15,
+        "pm_corrected_original": 2.540322580645161,
+        "pm_corrected_clean": 2.540322580645161,
         "humidity": null,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:37 AM",
+        "last_seen": "2026-12-16 05:32:37 AM",
         "eAQHI": 1
       }
     },
@@ -1738,16 +1738,16 @@
       "properties": {
         "sensor_index": 209845,
         "name": "AQSU-Muskeg Lake",
-        "pm25": 1.4690721649484535,
-        "pm_raw": 1.9,
-        "pm_corrected_original": 1.4690721649484535,
-        "pm_corrected_clean": 1.4690721649484535,
+        "pm25": 1.3144329896907214,
+        "pm_raw": 1.7,
+        "pm_corrected_original": 1.3144329896907214,
+        "pm_corrected_clean": 1.3144329896907214,
         "humidity": 55.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:26 AM",
+        "last_seen": "2026-12-16 05:32:27 AM",
         "eAQHI": 1
       }
     },
@@ -1763,16 +1763,16 @@
       "properties": {
         "sensor_index": 211611,
         "name": "FHQTC LRES Treaty Four Territory Air Quality Monitor",
-        "pm25": 0.9558823529411764,
-        "pm_raw": 1.2999999999999998,
-        "pm_corrected_original": 0.9558823529411764,
-        "pm_corrected_clean": 0.9558823529411764,
-        "humidity": 60.0,
+        "pm25": 0.4881974248927038,
+        "pm_raw": 0.6499999999999999,
+        "pm_corrected_original": 0.4881974248927038,
+        "pm_corrected_clean": 0.4881974248927038,
+        "humidity": 58.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:13 AM",
+        "last_seen": "2026-12-16 05:32:13 AM",
         "eAQHI": 1
       }
     },
@@ -1788,16 +1788,16 @@
       "properties": {
         "sensor_index": 214441,
         "name": "AQSU-Mistawasis",
-        "pm25": 0.7186081694402421,
-        "pm_raw": 1.0,
-        "pm_corrected_original": 0.7186081694402421,
-        "pm_corrected_clean": 0.7186081694402421,
+        "pm25": 0.5748865355521937,
+        "pm_raw": 0.8,
+        "pm_corrected_original": 0.5748865355521937,
+        "pm_corrected_clean": 0.5748865355521937,
         "humidity": 62.0,
         "method": "min_ab",
         "quality_flag": "channel_disagreement_lower_used",
         "use_for_map": true,
         "use_for_model": false,
-        "last_seen": "2026-12-16 05:01:59 AM",
+        "last_seen": "2026-12-16 05:31:59 AM",
         "eAQHI": 1
       }
     },
@@ -1813,16 +1813,16 @@
       "properties": {
         "sensor_index": 217321,
         "name": "University of Regina Turf Field",
-        "pm25": 0.18582306018854242,
-        "pm_raw": 0.25,
-        "pm_corrected_original": 0.18582306018854242,
-        "pm_corrected_clean": 0.18582306018854242,
-        "humidity": 59.0,
+        "pm25": 0.11266094420600858,
+        "pm_raw": 0.15,
+        "pm_corrected_original": 0.11266094420600858,
+        "pm_corrected_clean": 0.11266094420600858,
+        "humidity": 58.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:52 AM",
+        "last_seen": "2026-12-16 05:31:52 AM",
         "eAQHI": 1
       }
     },
@@ -1838,16 +1838,16 @@
       "properties": {
         "sensor_index": 218169,
         "name": "Mosaic Stadium Sideline (2)",
-        "pm25": 0.4213091922005571,
-        "pm_raw": 0.55,
-        "pm_corrected_original": 0.4213091922005571,
-        "pm_corrected_clean": 0.4213091922005571,
+        "pm25": 0.3447075208913649,
+        "pm_raw": 0.45,
+        "pm_corrected_original": 0.3447075208913649,
+        "pm_corrected_clean": 0.3447075208913649,
         "humidity": 56.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:28 AM",
+        "last_seen": "2026-12-16 05:31:29 AM",
         "eAQHI": 1
       }
     },
@@ -1872,7 +1872,7 @@
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:34 AM",
+        "last_seen": "2026-12-16 05:32:34 AM",
         "eAQHI": 1
       }
     },
@@ -1888,16 +1888,16 @@
       "properties": {
         "sensor_index": 223245,
         "name": "All Nations Healing Hospital/FHQTC Health Services",
-        "pm25": 0.2628755364806867,
-        "pm_raw": 0.35,
-        "pm_corrected_original": 0.2628755364806867,
-        "pm_corrected_clean": 0.2628755364806867,
-        "humidity": 58.0,
+        "pm25": 0.15172900494001412,
+        "pm_raw": 0.2,
+        "pm_corrected_original": 0.15172900494001412,
+        "pm_corrected_clean": 0.15172900494001412,
+        "humidity": 57.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:23 AM",
+        "last_seen": "2026-12-16 05:32:25 AM",
         "eAQHI": 1
       }
     },
@@ -1913,16 +1913,16 @@
       "properties": {
         "sensor_index": 224705,
         "name": "St. Henry's Sr School",
-        "pm25": 4.591121495327102,
-        "pm_raw": 6.55,
-        "pm_corrected_original": 4.591121495327102,
-        "pm_corrected_clean": 4.591121495327102,
-        "humidity": 64.0,
+        "pm25": 4.807312252964427,
+        "pm_raw": 6.95,
+        "pm_corrected_original": 4.807312252964427,
+        "pm_corrected_clean": 4.807312252964427,
+        "humidity": 65.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:05 AM",
+        "last_seen": "2026-12-16 05:32:05 AM",
         "eAQHI": 1
       }
     },
@@ -1942,12 +1942,12 @@
         "pm_raw": null,
         "pm_corrected_original": null,
         "pm_corrected_clean": null,
-        "humidity": 66.0,
+        "humidity": 65.0,
         "method": "extreme_diff",
         "quality_flag": "missing_pm",
         "use_for_map": false,
         "use_for_model": false,
-        "last_seen": "2026-12-16 05:02:12 AM",
+        "last_seen": "2026-12-16 05:30:11 AM",
         "eAQHI": null
       }
     },
@@ -1972,7 +1972,7 @@
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 04:59:05 AM",
+        "last_seen": "2026-12-16 05:31:05 AM",
         "eAQHI": 1
       }
     },
@@ -1992,12 +1992,12 @@
         "pm_raw": 0.0,
         "pm_corrected_original": 0.0,
         "pm_corrected_clean": 0.0,
-        "humidity": 54.0,
+        "humidity": 55.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:17 AM",
+        "last_seen": "2026-12-16 05:32:17 AM",
         "eAQHI": 1
       }
     },
@@ -2022,7 +2022,7 @@
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:25 AM",
+        "last_seen": "2026-12-16 05:31:26 AM",
         "eAQHI": 1
       }
     },
@@ -2047,7 +2047,7 @@
         "quality_flag": "missing_pm",
         "use_for_map": false,
         "use_for_model": false,
-        "last_seen": "2026-12-16 05:01:09 AM",
+        "last_seen": "2026-12-16 05:31:09 AM",
         "eAQHI": null
       }
     },
@@ -2072,7 +2072,7 @@
         "quality_flag": "missing_pm",
         "use_for_map": false,
         "use_for_model": false,
-        "last_seen": "2026-12-16 05:02:16 AM",
+        "last_seen": "2026-12-16 05:32:16 AM",
         "eAQHI": null
       }
     },
@@ -2088,16 +2088,16 @@
       "properties": {
         "sensor_index": 229353,
         "name": "Borden",
-        "pm25": 0.6317984046410442,
-        "pm_raw": 0.85,
-        "pm_corrected_original": 0.6317984046410442,
-        "pm_corrected_clean": 0.6317984046410442,
-        "humidity": 59.0,
+        "pm25": 1.3143776824034334,
+        "pm_raw": 1.75,
+        "pm_corrected_original": 1.3143776824034334,
+        "pm_corrected_clean": 1.3143776824034334,
+        "humidity": 58.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:39 AM",
+        "last_seen": "2026-12-16 05:32:39 AM",
         "eAQHI": 1
       }
     },
@@ -2113,16 +2113,16 @@
       "properties": {
         "sensor_index": 229921,
         "name": "Cudworth",
-        "pm25": 0.47259507829977626,
-        "pm_raw": 0.65,
-        "pm_corrected_original": 0.47259507829977626,
-        "pm_corrected_clean": 0.47259507829977626,
-        "humidity": 61.0,
+        "pm25": 0.4779411764705882,
+        "pm_raw": 0.6499999999999999,
+        "pm_corrected_original": 0.4779411764705882,
+        "pm_corrected_clean": 0.4779411764705882,
+        "humidity": 60.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:03 AM",
+        "last_seen": "2026-12-16 05:32:04 AM",
         "eAQHI": 1
       }
     },
@@ -2138,16 +2138,16 @@
       "properties": {
         "sensor_index": 231289,
         "name": "AQSU-One Arrow",
-        "pm25": 7.463235294117648,
-        "pm_raw": 10.15,
-        "pm_corrected_original": 7.463235294117648,
-        "pm_corrected_clean": 7.463235294117648,
+        "pm25": 9.74264705882353,
+        "pm_raw": 13.25,
+        "pm_corrected_original": 9.74264705882353,
+        "pm_corrected_clean": 9.74264705882353,
         "humidity": 60.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:00:50 AM",
+        "last_seen": "2026-12-16 05:32:50 AM",
         "eAQHI": 1
       }
     },
@@ -2163,16 +2163,16 @@
       "properties": {
         "sensor_index": 240967,
         "name": "Ocean Man First Nation",
-        "pm25": 3.344370860927153,
-        "pm_raw": 5.050000000000001,
-        "pm_corrected_original": 3.344370860927153,
-        "pm_corrected_clean": 3.344370860927153,
+        "pm25": 2.6490066225165565,
+        "pm_raw": 4.0,
+        "pm_corrected_original": 2.6490066225165565,
+        "pm_corrected_clean": 2.6490066225165565,
         "humidity": 68.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:41 AM",
+        "last_seen": "2026-12-16 05:31:41 AM",
         "eAQHI": 1
       }
     },
@@ -2188,16 +2188,16 @@
       "properties": {
         "sensor_index": 241461,
         "name": "Keeseekoose First Nation",
-        "pm25": 4.166666666666667,
-        "pm_raw": 6.5,
-        "pm_corrected_original": 4.166666666666667,
-        "pm_corrected_clean": 4.166666666666667,
-        "humidity": 71.0,
+        "pm25": 3.141025641025641,
+        "pm_raw": 4.9,
+        "pm_corrected_original": 3.141025641025641,
+        "pm_corrected_clean": 3.141025641025641,
+        "humidity": 70.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:12 AM",
+        "last_seen": "2026-12-16 05:31:12 AM",
         "eAQHI": 1
       }
     },
@@ -2213,16 +2213,16 @@
       "properties": {
         "sensor_index": 241487,
         "name": "Kahkewistahaw First Nation",
-        "pm25": 2.1474358974358974,
-        "pm_raw": 3.3499999999999996,
-        "pm_corrected_original": 2.1474358974358974,
-        "pm_corrected_clean": 2.1474358974358974,
+        "pm25": 1.923076923076923,
+        "pm_raw": 3.0,
+        "pm_corrected_original": 1.923076923076923,
+        "pm_corrected_clean": 1.923076923076923,
         "humidity": 70.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:01:19 AM",
+        "last_seen": "2026-12-16 05:31:20 AM",
         "eAQHI": 1
       }
     },
@@ -2238,16 +2238,16 @@
       "properties": {
         "sensor_index": 251803,
         "name": "Saskatchewan Polytechnic Moose Jaw Campus",
-        "pm25": 0.09615384615384616,
-        "pm_raw": 0.15000000000000002,
-        "pm_corrected_original": 0.09615384615384616,
-        "pm_corrected_clean": 0.09615384615384616,
+        "pm25": 0.06410256410256411,
+        "pm_raw": 0.1,
+        "pm_corrected_original": 0.06410256410256411,
+        "pm_corrected_clean": 0.06410256410256411,
         "humidity": 100.0,
         "method": "avg",
         "quality_flag": "high_rh",
         "use_for_map": true,
         "use_for_model": false,
-        "last_seen": "2026-12-16 05:00:45 AM",
+        "last_seen": "2026-12-16 05:32:46 AM",
         "eAQHI": 1
       }
     },
@@ -2263,16 +2263,16 @@
       "properties": {
         "sensor_index": 252811,
         "name": "AQSU-Yellow Quill",
-        "pm25": 0.43704156479217604,
-        "pm_raw": 0.65,
-        "pm_corrected_original": 0.43704156479217604,
-        "pm_corrected_clean": 0.43704156479217604,
-        "humidity": 67.0,
+        "pm25": 0.2728731942215088,
+        "pm_raw": 0.39999999999999997,
+        "pm_corrected_original": 0.2728731942215088,
+        "pm_corrected_clean": 0.2728731942215088,
+        "humidity": 66.0,
         "method": "avg",
         "quality_flag": "valid",
         "use_for_map": true,
         "use_for_model": true,
-        "last_seen": "2026-12-16 05:02:12 AM",
+        "last_seen": "2026-12-16 05:32:12 AM",
         "eAQHI": 1
       }
     }
