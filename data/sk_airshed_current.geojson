@@ -6,38 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -106.4,
-          52.2667
-        ]
-      },
-      "properties": {
-        "station_name": "Clavet",
-        "network": "WYAMZ",
-        "province": "SK",
-        "reading_date": "2026-12-17T06:00:00+00:00",
-        "source_url": "https://wyamz.ca/clavet-air-quality/",
-        "NO": 2.5,
-        "NO2": 8.0,
-        "NOX": 10.5,
-        "O3": 21.9,
-        "PM2.5": 1.0,
-        "TEMP": -14.2,
-        "WS": 0.3,
-        "WD": 146.2,
-        "RH": 79.5,
-        "AP": 953.9,
-        "AQI": 11.0,
-        "AQHI_calc": 2.15,
-        "aqhi_display": 2,
-        "aqhi_color": "#0099cb",
-        "aqhi_category": "Low"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -109.3106,
           53.0961
         ]
@@ -46,15 +14,15 @@
         "station_name": "Maidstone",
         "network": "WYAMZ",
         "province": "SK",
-        "reading_date": "2026-12-17T06:00:00+00:00",
+        "reading_date": "2026-12-17T07:00:00+00:00",
         "source_url": "https://wyamz.ca/maidstone-air-quality/",
-        "SO2": 0.76,
+        "SO2": 0.48,
         "H2S": 0.89,
-        "TEMP": -14.59,
-        "WS": 0.31,
-        "WD": 170.77,
-        "RH": 74.69,
-        "AP": 948.52,
+        "TEMP": -14.08,
+        "WS": 0.23,
+        "WD": 173.63,
+        "RH": 72.58,
+        "AP": 948.44,
         "aqhi_display": null,
         "aqhi_color": "#D3D3D3",
         "aqhi_category": null
@@ -73,16 +41,16 @@
         "station_name": "Kerrobert",
         "network": "WYAMZ",
         "province": "SK",
-        "reading_date": "2026-12-17T06:00:00+00:00",
+        "reading_date": "2026-12-17T07:00:00+00:00",
         "source_url": "https://wyamz.ca/kindersley-air-quality/",
         "SO2": 0.0,
-        "H2S": 0.3,
+        "H2S": 0.1,
         "PM2.5": 2.0,
-        "TEMP": -12.3,
-        "WS": 0.5,
-        "WD": 318.6,
-        "RH": 74.0,
-        "AP": 932.1,
+        "TEMP": -11.4,
+        "WS": 2.0,
+        "WD": 110.4,
+        "RH": 75.5,
+        "AP": 931.8,
         "AQI": 2.0,
         "aqhi_display": null,
         "aqhi_color": "#D3D3D3",
@@ -126,6 +94,73 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -104.50604,
+          50.453414
+        ]
+      },
+      "properties": {
+        "station_name": "East Regina",
+        "network": "GPAZ",
+        "province": "SK",
+        "reading_date": "2026-12-17T08:00:00+00:00",
+        "source_url": "https://www.gpaz.org/airquality/airqualityCB.php?CB=EastRegina",
+        "NO": 2.4,
+        "NO2": 16.2,
+        "NOX": 18.6,
+        "SO2": 2.1,
+        "H2S": 0.0,
+        "O3": 6.0,
+        "PM2.5": 10.0,
+        "TEMP": -13.4,
+        "WS": 1.3,
+        "WD": 84.7,
+        "RH": 86.6,
+        "AP": 0.0,
+        "PRE": 0.0,
+        "AQHI_calc": 2.17,
+        "aqhi_display": 2,
+        "aqhi_color": "#0099cb",
+        "aqhi_category": "Low"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.4,
+          52.2667
+        ]
+      },
+      "properties": {
+        "station_name": "Clavet",
+        "network": "WYAMZ",
+        "province": "SK",
+        "reading_date": "2026-12-17T06:00:00+00:00",
+        "source_url": "https://wyamz.ca/clavet-air-quality/",
+        "NO": 2.5,
+        "NO2": 8.0,
+        "NOX": 10.5,
+        "O3": 21.9,
+        "PM2.5": 1.0,
+        "TEMP": -14.2,
+        "WS": 0.3,
+        "WD": 146.2,
+        "RH": 79.5,
+        "AP": 953.9,
+        "AQI": 11.0,
+        "AQHI_calc": 2.15,
+        "aqhi_display": 2,
+        "aqhi_color": "#0099cb",
+        "aqhi_category": "Low",
+        "held": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -101.7194,
           49.1936
         ]
@@ -143,41 +178,8 @@
         "AP": 948.2,
         "aqhi_display": null,
         "aqhi_color": "#D3D3D3",
-        "aqhi_category": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -104.50604,
-          50.453414
-        ]
-      },
-      "properties": {
-        "station_name": "East Regina",
-        "network": "GPAZ",
-        "province": "SK",
-        "reading_date": "2026-12-17T07:00:00+00:00",
-        "source_url": "https://www.gpaz.org/airquality/airqualityCB.php?CB=EastRegina",
-        "NO": 1.2,
-        "NO2": 18.2,
-        "NOX": 19.3,
-        "SO2": 1.9,
-        "H2S": 0.0,
-        "O3": 3.6,
-        "PM2.5": 7.9,
-        "TEMP": -12.3,
-        "WS": 0.8,
-        "WD": 93.1,
-        "RH": 87.5,
-        "AP": 0.0,
-        "PRE": 0.0,
-        "AQHI_calc": 2.25,
-        "aqhi_display": 2,
-        "aqhi_color": "#0099cb",
-        "aqhi_category": "Low"
+        "aqhi_category": null,
+        "held": true
       }
     },
     {
