@@ -6,6 +6,70 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -108.4307,
+          54.1252
+        ]
+      },
+      "properties": {
+        "station_name": "Meadow Lake",
+        "network": "WYAMZ",
+        "province": "SK",
+        "reading_date": "2026-12-19T09:00:00+00:00",
+        "source_url": "https://wyamz.ca/meadow-lake-air-quality/",
+        "NO": -0.1,
+        "NO2": 2.9,
+        "NOX": 2.8,
+        "O3": 35.7,
+        "PM2.5": 3.0,
+        "TEMP": -1.7,
+        "WS": 2.0,
+        "WD": 219.3,
+        "RH": 55.0,
+        "AP": 940.2,
+        "AQI": 18.0,
+        "AQHI_calc": 2.21,
+        "aqhi_display": 2,
+        "aqhi_color": "#0099cb",
+        "aqhi_category": "Low"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.4,
+          52.2667
+        ]
+      },
+      "properties": {
+        "station_name": "Clavet",
+        "network": "WYAMZ",
+        "province": "SK",
+        "reading_date": "2026-12-19T09:00:00+00:00",
+        "source_url": "https://wyamz.ca/clavet-air-quality/",
+        "NO": 0.6,
+        "NO2": 3.0,
+        "NOX": 3.6,
+        "O3": 33.4,
+        "PM2.5": 4.1,
+        "TEMP": -2.1,
+        "WS": 2.9,
+        "WD": 247.1,
+        "RH": 77.4,
+        "AP": 938.0,
+        "AQI": 17.0,
+        "AQHI_calc": 2.57,
+        "aqhi_display": 3,
+        "aqhi_color": "#016797",
+        "aqhi_category": "Low"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -109.3106,
           53.0961
         ]
@@ -14,15 +78,15 @@
         "station_name": "Maidstone",
         "network": "WYAMZ",
         "province": "SK",
-        "reading_date": "2026-12-19T08:00:00+00:00",
+        "reading_date": "2026-12-19T09:00:00+00:00",
         "source_url": "https://wyamz.ca/maidstone-air-quality/",
-        "SO2": 1.45,
-        "H2S": 0.85,
-        "TEMP": -1.72,
-        "WS": 1.64,
-        "WD": 294.78,
-        "RH": 61.29,
-        "AP": 933.43,
+        "SO2": 1.05,
+        "H2S": 0.65,
+        "TEMP": -1.97,
+        "WS": 2.44,
+        "WD": 303.44,
+        "RH": 61.2,
+        "AP": 933.56,
         "aqhi_display": null,
         "aqhi_color": "#D3D3D3",
         "aqhi_category": null
@@ -41,16 +105,16 @@
         "station_name": "Kerrobert",
         "network": "WYAMZ",
         "province": "SK",
-        "reading_date": "2026-12-19T08:00:00+00:00",
+        "reading_date": "2026-12-19T09:00:00+00:00",
         "source_url": "https://wyamz.ca/kindersley-air-quality/",
-        "SO2": 0.1,
-        "H2S": -0.1,
-        "PM2.5": 2.0,
-        "TEMP": -3.6,
-        "WS": 4.9,
-        "WD": 273.7,
-        "RH": 69.7,
-        "AP": 920.4,
+        "SO2": 0.0,
+        "H2S": 0.0,
+        "PM2.5": 3.0,
+        "TEMP": -5.4,
+        "WS": 3.4,
+        "WD": 265.3,
+        "RH": 75.5,
+        "AP": 920.3,
         "AQI": 2.0,
         "aqhi_display": null,
         "aqhi_color": "#D3D3D3",
@@ -215,157 +279,25 @@
         "station_name": "East Regina",
         "network": "GPAZ",
         "province": "SK",
-        "reading_date": "2026-12-19T09:00:00+00:00",
+        "reading_date": "2026-12-19T10:00:00+00:00",
         "source_url": "https://www.gpaz.org/airquality/airqualityCB.php?CB=EastRegina",
         "NO": 0.0,
-        "NO2": 1.7,
-        "NOX": 1.5,
-        "SO2": 1.9,
+        "NO2": 1.9,
+        "NOX": 1.7,
+        "SO2": 2.1,
         "H2S": 0.0,
-        "O3": 24.7,
-        "PM2.5": 8.7,
-        "TEMP": 0.67,
-        "WS": 5.1,
-        "WD": 289.0,
-        "RH": 91.1,
+        "O3": 24.4,
+        "PM2.5": 5.7,
+        "TEMP": -0.13,
+        "WS": 4.5,
+        "WD": 288.0,
+        "RH": 84.9,
         "AP": 0.0,
         "PRE": 0.0,
-        "AQHI_calc": 1.84,
+        "AQHI_calc": 1.81,
         "aqhi_display": 2,
         "aqhi_color": "#0099cb",
         "aqhi_category": "Low"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -102.1667,
-          49.2333
-        ]
-      },
-      "properties": {
-        "station_name": "Oxbow",
-        "network": "SESAA",
-        "province": "SK",
-        "reading_date": "2026-12-19T04:00:00+00:00",
-        "source_url": "https://sesaa.ca/oxbow-air-quality/",
-        "NO": -0.1,
-        "NO2": 48.5,
-        "NOX": 48.4,
-        "SO2": 0.7,
-        "H2S": 1.5,
-        "PM2.5": 9.5,
-        "TEMP": 2.5,
-        "WS": 6.8,
-        "WD": 219.3,
-        "RH": 82.6,
-        "AP": 929.8,
-        "AQI": 12.0,
-        "aqhi_display": null,
-        "aqhi_color": "#D3D3D3",
-        "aqhi_category": null,
-        "held": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -103.05,
-          49.6667
-        ]
-      },
-      "properties": {
-        "station_name": "Stoughton",
-        "network": "SESAA",
-        "province": "SK",
-        "reading_date": "2026-12-19T04:00:00+00:00",
-        "source_url": "https://sesaa.ca/stoughton-air-quality/",
-        "NO": -0.1,
-        "NO2": 0.9,
-        "NOX": 0.7,
-        "SO2": 1.6,
-        "H2S": 0.4,
-        "PM2.5": 5.1,
-        "TEMP": 1.4,
-        "WS": 4.0,
-        "WD": 358.6,
-        "RH": 75.0,
-        "AP": 923.5,
-        "AQI": 4.0,
-        "aqhi_display": null,
-        "aqhi_color": "#D3D3D3",
-        "aqhi_category": null,
-        "held": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -108.4307,
-          54.1252
-        ]
-      },
-      "properties": {
-        "station_name": "Meadow Lake",
-        "network": "WYAMZ",
-        "province": "SK",
-        "reading_date": "2026-12-19T05:00:00+00:00",
-        "source_url": "https://wyamz.ca/meadow-lake-air-quality/",
-        "NO": 0.2,
-        "NO2": 5.2,
-        "NOX": 5.3,
-        "O3": 25.9,
-        "PM2.5": 10.0,
-        "TEMP": -2.1,
-        "WS": 1.5,
-        "WD": 215.1,
-        "RH": 63.2,
-        "AP": 939.8,
-        "AQI": 13.0,
-        "AQHI_calc": 2.11,
-        "aqhi_display": 2,
-        "aqhi_color": "#0099cb",
-        "aqhi_category": "Low",
-        "held": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -106.4,
-          52.2667
-        ]
-      },
-      "properties": {
-        "station_name": "Clavet",
-        "network": "WYAMZ",
-        "province": "SK",
-        "reading_date": "2026-12-19T05:00:00+00:00",
-        "source_url": "https://wyamz.ca/clavet-air-quality/",
-        "NO": -0.1,
-        "NO2": 5.5,
-        "NOX": 5.4,
-        "O3": 25.9,
-        "PM2.5": 47.8,
-        "TEMP": -1.8,
-        "WS": 3.5,
-        "WD": 303.2,
-        "RH": 85.1,
-        "AP": 935.2,
-        "AQI": 34.0,
-        "AQHI_calc": 3.16,
-        "aqhi_display": 3,
-        "aqhi_color": "#016797",
-        "aqhi_category": "Low",
-        "held": true
       }
     }
   ]
