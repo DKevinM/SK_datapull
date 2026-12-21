@@ -24,7 +24,12 @@ MAX_RETRIES = 3
 
 def fetch_json(url, params, label):
     for attempt in range(1, MAX_RETRIES + 1):
-        r = requests.get(url, params=params)
+        try:
+            r = requests.get(url, params=params, timeout=60)
+        except requests.RequestException as ex:
+            # One source being down shouldn't stop the map: the others still carry it.
+            print(f"FAILED ({type(ex).__name__}): {label}")
+            return None
         try:
             data = r.json()
         except ValueError:
@@ -75,6 +80,15 @@ RAW_APIS = {
 }
 
 OUTPUT = Path("data/current_map.geojson")
+
+# Fresh hourly readings (2026-12-21). The *_Raw tables above update once a day (~06:40 UTC), so on their own
+# the "current" map was up to a day old. The province's Hourly layer (CURRENT_API) is about an hour behind but
+# holds only the newest hour; collect_sk_hourly.py saves it every 15 min. Checked over 66 station-hours: same
+# hour labels and same values as the Raw tables (Raw just rounds wind to whole numbers).
+HOURLY_CSV = Path("/opt/airquality/data/sk_hourly/sk_hourly.csv")
+
+# A station whose newest AQHI is older than this isn't "current" and is left off the map.
+MAX_AGE_HOURS = 6
 
 # =========================================================
 # TIME WINDOW
@@ -137,7 +151,7 @@ current_data = fetch_json(
     CURRENT_API,
     {
         "where": "1=1",
-        "outFields": "COMMUNITY,DATETIME",
+        "outFields": "*",
         "returnGeometry": "true",
         "outSR": "4326",
         "f": "geojson"
@@ -147,7 +161,7 @@ current_data = fetch_json(
 
 station_geometry = {}
 
-if current_data:
+if current_data and "features" in current_data:
     for f in current_data["features"]:
 
         p = f["properties"]
@@ -161,6 +175,20 @@ print("Current geometry stations:", len(station_geometry))
 # =========================================================
 
 rows = []
+
+
+def add_row(station, when, a, source):
+    pm25, no2, o3 = clean_val(a.get("PM2_5")), clean_val(a.get("NO2")), clean_val(a.get("O3"))
+    rows.append({
+        "station": station,
+        "datetime": when,
+        "PM25": pm25, "NO2": no2, "O3": o3,
+        "WS": clean_val(a.get("WS")), "WD": clean_val(a.get("WD")),
+        "TEMP": clean_val(a.get("TEMP")), "RH": clean_val(a.get("RH")),
+        "AQHI": calc_aqhi(pm25, no2, o3),
+        "source": source,
+    })
+
 
 for i, (station, api) in enumerate(RAW_APIS.items()):
 
@@ -192,33 +220,22 @@ for i, (station, api) in enumerate(RAW_APIS.items()):
     for f in data["features"]:
 
         a = f["attributes"]
+        add_row(station, datetime.fromtimestamp(a["DATETIME"] / 1000, timezone.utc), a, "raw")
 
-        pm25 = clean_val(a.get("PM2_5"))
-        no2  = clean_val(a.get("NO2"))
-        o3   = clean_val(a.get("O3"))
+# Our saved hourly readings, then the live newest hour (covers us if the collector has stopped).
+if HOURLY_CSV.exists():
+    saved = pd.read_csv(HOURLY_CSV)
+    for a in saved[saved["COMMUNITY"].isin(RAW_APIS)].to_dict("records"):
+        add_row(a["COMMUNITY"], pd.Timestamp(a["datetime_utc"]).to_pydatetime(), a, "hourly")
+        if a["COMMUNITY"] not in station_geometry and pd.notna(a.get("lon")) and pd.notna(a.get("lat")):
+            station_geometry[a["COMMUNITY"]] = {"type": "Point", "coordinates": [a["lon"], a["lat"]]}
+else:
+    print("Saved hourly readings not found:", HOURLY_CSV)
 
-        rows.append({
-
-            "station": station,
-
-            "datetime": datetime.fromtimestamp(
-                a["DATETIME"] / 1000,
-                timezone.utc
-            ),
-
-            "PM25": pm25,
-            "NO2": no2,
-            "O3": o3,
-
-            "WS": clean_val(a.get("WS")),
-            "WD": clean_val(a.get("WD")),
-            "TEMP": clean_val(a.get("TEMP")),
-            "RH": clean_val(a.get("RH")),
-
-            "AQHI": calc_aqhi(pm25, no2, o3),
-
-            "geometry": station_geometry.get(station)
-        })
+for f in (current_data or {}).get("features", []):
+    a = f["properties"]
+    if a.get("DATETIME") and a.get("COMMUNITY") in RAW_APIS:
+        add_row(a["COMMUNITY"], datetime.fromtimestamp(a["DATETIME"] / 1000, timezone.utc), a, "live")
 
 # =========================================================
 # DATAFRAME
@@ -236,21 +253,33 @@ print("Total rows:", len(df))
 print("Stations:", df["station"].nunique())
 
 # =========================================================
-# SORT
+# ONE ROW PER STATION-HOUR, NO MISSING HOURS
 # =========================================================
+# Where sources overlap: Raw table first, then live, then our saved copy. Every station gets a full run of
+# hours, so a lag of 3 rows really is 3 hours ago even when an hour is missing.
 
-df = df.sort_values(["station", "datetime"])
+VALUE_COLS = ["PM25", "NO2", "O3", "WS", "WD", "TEMP", "RH", "AQHI"]
+
+df["datetime"] = pd.to_datetime(df["datetime"], utc=True).dt.floor("h")
+df[VALUE_COLS] = df[VALUE_COLS].apply(pd.to_numeric, errors="coerce")
+df["rank"] = df["source"].map({"raw": 0, "live": 1, "hourly": 2})
+df = df.sort_values(["station", "datetime", "rank"]).drop_duplicates(["station", "datetime"])
+print("Rows used by source:", df["source"].value_counts().to_dict())
+
+df = pd.concat([
+    g.set_index("datetime")[VALUE_COLS].asfreq("h").assign(station=name).reset_index()
+    for name, g in df.groupby("station")
+], ignore_index=True)
+df["geometry"] = df["station"].map(station_geometry)
 
 # =========================================================
 # LAGS
 # =========================================================
+# A gap of up to 3 hours is carried forward for the lags only; the reading shown is always a real one.
 
-df["AQHI_lag1"]  = df.groupby("station")["AQHI"].shift(1)
-df["AQHI_lag2"]  = df.groupby("station")["AQHI"].shift(2)
-df["AQHI_lag3"]  = df.groupby("station")["AQHI"].shift(3)
-df["AQHI_lag6"]  = df.groupby("station")["AQHI"].shift(6)
-df["AQHI_lag12"] = df.groupby("station")["AQHI"].shift(12)
-df["AQHI_lag24"] = df.groupby("station")["AQHI"].shift(24)
+df["AQHI_held"] = df.groupby("station")["AQHI"].ffill(limit=3)
+for h in [1, 2, 3, 6, 12, 24]:
+    df[f"AQHI_lag{h}"] = df.groupby("station")["AQHI_held"].shift(h)
 
 # =========================================================
 # CHANGES
@@ -273,29 +302,19 @@ df["sin_doy"] = np.sin(2*np.pi*df["doy"]/365)
 df["cos_doy"] = np.cos(2*np.pi*df["doy"]/365)
 
 # =========================================================
-# DROP INCOMPLETE
-# =========================================================
-
-stations_before_lag_filter = set(df["station"].unique())
-
-df = df.dropna(subset=[
-    "AQHI_lag1",
-    "AQHI_lag2",
-    "AQHI_lag3",
-    "AQHI_lag6"
-])
-
-print("\nRows after lag filtering:", len(df))
-
-dropped_stations = stations_before_lag_filter - set(df["station"].unique())
-for station in sorted(dropped_stations):
-    print(f"Skipping {station}; insufficient lag history within the cutoff window")
-
-# =========================================================
 # LATEST
 # =========================================================
+# Newest hour with a real AQHI. A station with no AQHI in the last MAX_AGE_HOURS is left off, by name.
 
-latest = df.groupby("station").tail(1)
+all_stations = set(RAW_APIS)
+df = df.dropna(subset=["AQHI"])
+df = df[df["datetime"] >= now_utc - timedelta(hours=MAX_AGE_HOURS)]
+df = df[df["geometry"].notna()]
+
+latest = df.sort_values(["station", "datetime"]).groupby("station").tail(1).drop(columns="AQHI_held")
+
+for station in sorted(all_stations - set(latest["station"])):
+    print(f"Skipping {station}; no AQHI in the last {MAX_AGE_HOURS} h")
 
 print("\nLatest rows:", len(latest))
 
@@ -310,7 +329,7 @@ print("\nLatest rows:", len(latest))
 if len(latest) == 0:
     raise SystemExit(
         "No station has a complete current-conditions feature row "
-        "(all stations dropped by lag filtering or upstream fetch failure). "
+        f"(no AQHI in the last {MAX_AGE_HOURS} h, or upstream fetch failure). "
         "Refusing to overwrite the published output."
     )
 
@@ -368,6 +387,13 @@ for _, row in latest.iterrows():
 
     features.append(feature)
 
+# A missing value must be null: json.dump would write NaN, which browsers refuse to read.
+for feature in features:
+    p = feature["properties"]
+    for k, v in p.items():
+        if isinstance(v, float) and not math.isfinite(v):
+            p[k] = None
+
 geojson = {
     "type": "FeatureCollection",
     "features": features
@@ -376,6 +402,6 @@ geojson = {
 OUTPUT.parent.mkdir(parents=True, exist_ok=True)
 
 with open(OUTPUT, "w") as f:
-    json.dump(geojson, f)
+    json.dump(geojson, f, allow_nan=False)
 
 print("\nMap features:", len(features))
