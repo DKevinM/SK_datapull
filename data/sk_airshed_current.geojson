@@ -14,15 +14,15 @@
         "station_name": "Maidstone",
         "network": "WYAMZ",
         "province": "SK",
-        "reading_date": "2026-12-21T06:00:00+00:00",
+        "reading_date": "2026-12-21T07:00:00+00:00",
         "source_url": "https://wyamz.ca/maidstone-air-quality/",
-        "SO2": 0.64,
-        "H2S": 0.75,
-        "TEMP": -15.23,
-        "WS": 0.28,
-        "WD": 293.35,
-        "RH": 68.13,
-        "AP": 941.13,
+        "SO2": 1.06,
+        "H2S": 0.79,
+        "TEMP": -14.65,
+        "WS": 0.57,
+        "WD": 149.34,
+        "RH": 71.52,
+        "AP": 940.91,
         "aqhi_display": null,
         "aqhi_color": "#D3D3D3",
         "aqhi_category": null
@@ -41,16 +41,16 @@
         "station_name": "Kerrobert",
         "network": "WYAMZ",
         "province": "SK",
-        "reading_date": "2026-12-21T06:00:00+00:00",
+        "reading_date": "2026-12-21T07:00:00+00:00",
         "source_url": "https://wyamz.ca/kindersley-air-quality/",
-        "SO2": 0.0,
-        "H2S": 0.0,
+        "SO2": 0.1,
+        "H2S": -0.2,
         "PM2.5": 3.0,
-        "TEMP": -10.9,
-        "WS": 2.4,
-        "WD": 52.5,
-        "RH": 69.4,
-        "AP": 923.5,
+        "TEMP": -10.5,
+        "WS": 2.8,
+        "WD": 61.8,
+        "RH": 68.2,
+        "AP": 922.9,
         "AQI": 2.0,
         "aqhi_display": null,
         "aqhi_color": "#D3D3D3",
@@ -211,6 +211,40 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -104.50604,
+          50.453414
+        ]
+      },
+      "properties": {
+        "station_name": "East Regina",
+        "network": "GPAZ",
+        "province": "SK",
+        "reading_date": "2026-12-21T08:00:00+00:00",
+        "source_url": "https://www.gpaz.org/airquality/airqualityCB.php?CB=EastRegina",
+        "NO": 0.0,
+        "NO2": 4.7,
+        "NOX": 4.7,
+        "SO2": 2.1,
+        "H2S": 0.0,
+        "O3": 17.4,
+        "PM2.5": 6.5,
+        "TEMP": -9.81,
+        "WS": 2.4,
+        "WD": 100.0,
+        "RH": 89.5,
+        "AP": 0.0,
+        "PRE": 0.0,
+        "AQHI_calc": 1.67,
+        "aqhi_display": 2,
+        "aqhi_color": "#0099cb",
+        "aqhi_category": "Low"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -103.85,
           49.6608
         ]
@@ -233,41 +267,8 @@
         "AQI": 18.0,
         "aqhi_display": null,
         "aqhi_color": "#D3D3D3",
-        "aqhi_category": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -104.50604,
-          50.453414
-        ]
-      },
-      "properties": {
-        "station_name": "East Regina",
-        "network": "GPAZ",
-        "province": "SK",
-        "reading_date": "2026-12-21T07:00:00+00:00",
-        "source_url": "https://www.gpaz.org/airquality/airqualityCB.php?CB=EastRegina",
-        "NO": 0.1,
-        "NO2": 5.1,
-        "NOX": 5.2,
-        "SO2": 2.2,
-        "H2S": 0.0,
-        "O3": 13.4,
-        "PM2.5": 6.7,
-        "TEMP": -11.8,
-        "WS": 2.5,
-        "WD": 118.0,
-        "RH": 87.7,
-        "AP": 0.0,
-        "PRE": 0.0,
-        "AQHI_calc": 1.81,
-        "aqhi_display": 2,
-        "aqhi_color": "#0099cb",
-        "aqhi_category": "Low"
+        "aqhi_category": null,
+        "held": true
       }
     },
     {
@@ -297,39 +298,6 @@
         "AP": 946.5,
         "AQI": 7.0,
         "AQHI_calc": 1.56,
-        "aqhi_display": 2,
-        "aqhi_color": "#0099cb",
-        "aqhi_category": "Low",
-        "held": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -108.4307,
-          54.1252
-        ]
-      },
-      "properties": {
-        "station_name": "Meadow Lake",
-        "network": "WYAMZ",
-        "province": "SK",
-        "reading_date": "2026-12-21T02:00:00+00:00",
-        "source_url": "https://wyamz.ca/meadow-lake-air-quality/",
-        "NO": 0.8,
-        "NO2": 10.8,
-        "NOX": 11.6,
-        "O3": 16.8,
-        "PM2.5": 17.8,
-        "TEMP": -12.4,
-        "WS": 0.0,
-        "WD": 263.8,
-        "RH": 68.7,
-        "AP": 951.6,
-        "AQI": 15.0,
-        "AQHI_calc": 2.41,
         "aqhi_display": 2,
         "aqhi_color": "#0099cb",
         "aqhi_category": "Low",
