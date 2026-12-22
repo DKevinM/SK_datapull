@@ -282,6 +282,9 @@ avg3 = df.groupby("station")[["PM25", "NO2", "O3"]].transform(lambda c: c.rollin
 aqhi3 = (1000 / 10.4) * (np.exp(0.000871 * avg3["NO2"]) + np.exp(0.000537 * avg3["O3"])
                          + np.exp(0.000487 * avg3["PM25"]) - 3)
 df["AQHI"] = aqhi3.round().clip(1, 10)
+# The forecast model was trained on AQHI to one decimal (clipped 1-11), not whole numbers; it can't see a
+# climb starting without the decimals (rescore 2026-12-22). The map still shows the whole number.
+df["AQHI_dec"] = aqhi3.clip(1, 11).round(1)
 
 # =========================================================
 # LAGS
@@ -291,6 +294,9 @@ df["AQHI"] = aqhi3.round().clip(1, 10)
 df["AQHI_held"] = df.groupby("station")["AQHI"].ffill(limit=3)
 for h in [1, 2, 3, 6, 12, 24]:
     df[f"AQHI_lag{h}"] = df.groupby("station")["AQHI_held"].shift(h)
+df["AQHI_dec_held"] = df.groupby("station")["AQHI_dec"].ffill(limit=3)
+for h in [1, 2, 3, 6, 12, 24]:
+    df[f"AQHI_dec_lag{h}"] = df.groupby("station")["AQHI_dec_held"].shift(h)
 
 # =========================================================
 # CHANGES
@@ -298,6 +304,8 @@ for h in [1, 2, 3, 6, 12, 24]:
 
 df["AQHI_change_1h"] = df["AQHI"] - df["AQHI_lag1"]
 df["AQHI_change_3h"] = df["AQHI"] - df["AQHI_lag3"]
+df["AQHI_dec_change_1h"] = df["AQHI_dec"] - df["AQHI_dec_lag1"]
+df["AQHI_dec_change_3h"] = df["AQHI_dec"] - df["AQHI_dec_lag3"]
 
 # =========================================================
 # TEMPORAL
@@ -322,7 +330,7 @@ df = df.dropna(subset=["AQHI"])
 df = df[df["datetime"] >= now_utc - timedelta(hours=MAX_AGE_HOURS)]
 df = df[df["geometry"].notna()]
 
-latest = df.sort_values(["station", "datetime"]).groupby("station").tail(1).drop(columns="AQHI_held")
+latest = df.sort_values(["station", "datetime"]).groupby("station").tail(1).drop(columns=["AQHI_held", "AQHI_dec_held"])
 
 for station in sorted(all_stations - set(latest["station"])):
     print(f"Skipping {station}; no AQHI in the last {MAX_AGE_HOURS} h")

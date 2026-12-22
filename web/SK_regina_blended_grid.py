@@ -575,6 +575,17 @@ def load_airpointer() -> pd.DataFrame:
 def forecast_station_aqhi(stations: pd.DataFrame) -> pd.DataFrame:
     model = load_joblib_model(RF_MODEL_PATHS)
     X = stations[FEATURE_COLS].copy()
+    # The model was trained on AQHI to one decimal. build_current.py writes AQHI_dec, AQHI_dec_lag1, ... next to
+    # the whole-number columns the map shows; use them where present, else keep the whole number (rescore 2026-12-22).
+    n_dec = 0
+    for c in FEATURE_COLS:
+        if c.startswith("AQHI"):
+            dec = c.replace("AQHI", "AQHI_dec", 1)
+            if dec in stations.columns:
+                v = pd.to_numeric(stations[dec], errors="coerce")
+                n_dec += int(v.notna().sum())
+                X[c] = v.fillna(X[c])
+    print(f"Forecast inputs: {n_dec} decimal AQHI values used")
     preds = model.predict(X)
 
     out = stations.copy()
