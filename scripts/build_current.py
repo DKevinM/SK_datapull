@@ -273,6 +273,17 @@ df = pd.concat([
 df["geometry"] = df["station"].map(station_geometry)
 
 # =========================================================
+# AQHI FROM 3-HOUR AVERAGES (official method)
+# =========================================================
+# Each gas is averaged over the last 3 hours (at least 2 of the 3 needed), then put through the formula.
+# Same rule as build_training_dataset.py. The gas readings shown stay the 1-hour values.
+
+avg3 = df.groupby("station")[["PM25", "NO2", "O3"]].transform(lambda c: c.rolling(3, min_periods=2).mean())
+aqhi3 = (1000 / 10.4) * (np.exp(0.000871 * avg3["NO2"]) + np.exp(0.000537 * avg3["O3"])
+                         + np.exp(0.000487 * avg3["PM25"]) - 3)
+df["AQHI"] = aqhi3.round().clip(1, 10)
+
+# =========================================================
 # LAGS
 # =========================================================
 # A gap of up to 3 hours is carried forward for the lags only; the reading shown is always a real one.
