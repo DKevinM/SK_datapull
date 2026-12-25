@@ -14,20 +14,20 @@
         "station_name": "Clavet",
         "network": "WYAMZ",
         "province": "SK",
-        "reading_date": "2026-12-25T05:00:00+00:00",
+        "reading_date": "2026-12-25T06:00:00+00:00",
         "source_url": "https://wyamz.ca/clavet-air-quality/",
-        "NO": 0.3,
-        "NO2": 5.0,
-        "NOX": 5.3,
-        "O3": 32.7,
+        "NO": 0.0,
+        "NO2": 4.3,
+        "NOX": 4.3,
+        "O3": 33.5,
         "PM2.5": 1.0,
-        "TEMP": -15.5,
-        "WS": 1.7,
-        "WD": 106.9,
-        "RH": 77.7,
-        "AP": 934.1,
-        "AQI": 16.0,
-        "AQHI_calc": 2.2,
+        "TEMP": -15.4,
+        "WS": 1.6,
+        "WD": 103.0,
+        "RH": 78.1,
+        "AP": 934.0,
+        "AQI": 17.0,
+        "AQHI_calc": 2.19,
         "aqhi_display": 2,
         "aqhi_color": "#0099cb",
         "aqhi_category": "Low"
@@ -46,44 +46,15 @@
         "station_name": "Maidstone",
         "network": "WYAMZ",
         "province": "SK",
-        "reading_date": "2026-12-25T05:00:00+00:00",
+        "reading_date": "2026-12-25T06:00:00+00:00",
         "source_url": "https://wyamz.ca/maidstone-air-quality/",
-        "SO2": 0.57,
-        "H2S": 0.76,
-        "TEMP": -15.88,
+        "SO2": 0.48,
+        "H2S": 0.52,
+        "TEMP": -16.17,
         "WS": 0.48,
-        "WD": 237.08,
-        "RH": 70.53,
-        "AP": 931.63,
-        "aqhi_display": null,
-        "aqhi_color": "#D3D3D3",
-        "aqhi_category": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -109.1333,
-          51.9167
-        ]
-      },
-      "properties": {
-        "station_name": "Kerrobert",
-        "network": "WYAMZ",
-        "province": "SK",
-        "reading_date": "2026-12-25T05:00:00+00:00",
-        "source_url": "https://wyamz.ca/kindersley-air-quality/",
-        "SO2": -0.2,
-        "H2S": -0.7,
-        "PM2.5": 6.0,
-        "TEMP": -12.3,
-        "WS": 3.7,
-        "WD": 337.8,
-        "RH": 76.2,
-        "AP": 914.2,
-        "AQI": 5.0,
+        "WD": 268.36,
+        "RH": 70.12,
+        "AP": 931.77,
         "aqhi_display": null,
         "aqhi_color": "#D3D3D3",
         "aqhi_category": null
@@ -273,6 +244,36 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -109.1333,
+          51.9167
+        ]
+      },
+      "properties": {
+        "station_name": "Kerrobert",
+        "network": "WYAMZ",
+        "province": "SK",
+        "reading_date": "2026-12-25T05:00:00+00:00",
+        "source_url": "https://wyamz.ca/kindersley-air-quality/",
+        "SO2": -0.2,
+        "H2S": -0.7,
+        "PM2.5": 6.0,
+        "TEMP": -12.3,
+        "WS": 3.7,
+        "WD": 337.8,
+        "RH": 76.2,
+        "AP": 914.2,
+        "AQI": 5.0,
+        "aqhi_display": null,
+        "aqhi_color": "#D3D3D3",
+        "aqhi_category": null,
+        "held": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -102.1667,
           49.2333
         ]
@@ -298,39 +299,6 @@
         "aqhi_display": null,
         "aqhi_color": "#D3D3D3",
         "aqhi_category": null,
-        "held": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -108.4307,
-          54.1252
-        ]
-      },
-      "properties": {
-        "station_name": "Meadow Lake",
-        "network": "WYAMZ",
-        "province": "SK",
-        "reading_date": "2026-12-25T01:00:00+00:00",
-        "source_url": "https://wyamz.ca/meadow-lake-air-quality/",
-        "NO": -0.1,
-        "NO2": 0.6,
-        "NOX": 0.5,
-        "O3": 38.7,
-        "PM2.5": 1.0,
-        "TEMP": -9.8,
-        "WS": 0.6,
-        "WD": 91.7,
-        "RH": 65.1,
-        "AP": 941.7,
-        "AQI": 19.0,
-        "AQHI_calc": 2.13,
-        "aqhi_display": 2,
-        "aqhi_color": "#0099cb",
-        "aqhi_category": "Low",
         "held": true
       }
     }
