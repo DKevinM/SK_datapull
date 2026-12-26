@@ -14,15 +14,44 @@
         "station_name": "Maidstone",
         "network": "WYAMZ",
         "province": "SK",
-        "reading_date": "2026-12-26T06:00:00+00:00",
+        "reading_date": "2026-12-26T07:00:00+00:00",
         "source_url": "https://wyamz.ca/maidstone-air-quality/",
-        "SO2": 0.6,
-        "H2S": 0.62,
-        "TEMP": -14.53,
-        "WS": 0.19,
-        "WD": 171.32,
-        "RH": 73.24,
-        "AP": 940.65,
+        "SO2": 0.61,
+        "H2S": 0.57,
+        "TEMP": -14.5,
+        "WS": 0.08,
+        "WD": 203.25,
+        "RH": 71.69,
+        "AP": 941.24,
+        "aqhi_display": null,
+        "aqhi_color": "#D3D3D3",
+        "aqhi_category": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.1333,
+          51.9167
+        ]
+      },
+      "properties": {
+        "station_name": "Kerrobert",
+        "network": "WYAMZ",
+        "province": "SK",
+        "reading_date": "2026-12-26T07:00:00+00:00",
+        "source_url": "https://wyamz.ca/kindersley-air-quality/",
+        "SO2": 0.0,
+        "H2S": -0.5,
+        "PM2.5": 4.0,
+        "TEMP": -10.2,
+        "WS": 2.2,
+        "WD": 268.4,
+        "RH": 66.4,
+        "AP": 926.7,
+        "AQI": 3.0,
         "aqhi_display": null,
         "aqhi_color": "#D3D3D3",
         "aqhi_category": null
@@ -302,36 +331,6 @@
         "aqhi_display": 4,
         "aqhi_color": "#fffe03",
         "aqhi_category": "Moderate",
-        "held": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -109.1333,
-          51.9167
-        ]
-      },
-      "properties": {
-        "station_name": "Kerrobert",
-        "network": "WYAMZ",
-        "province": "SK",
-        "reading_date": "2026-12-26T05:00:00+00:00",
-        "source_url": "https://wyamz.ca/kindersley-air-quality/",
-        "SO2": 0.0,
-        "H2S": -0.4,
-        "PM2.5": 4.0,
-        "TEMP": -10.5,
-        "WS": 1.8,
-        "WD": 243.3,
-        "RH": 71.0,
-        "AP": 925.5,
-        "AQI": 3.0,
-        "aqhi_display": null,
-        "aqhi_color": "#D3D3D3",
-        "aqhi_category": null,
         "held": true
       }
     }
