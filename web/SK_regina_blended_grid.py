@@ -100,9 +100,21 @@ REGINA_GRID_STEP_DEG = 0.02
 # Provincial grid should stay coarser for browser performance.
 SK_GRID_STEP_DEG = 0.10
 
-# PurpleAir persistence age limit.
-# If you are troubleshooting stale files, temporarily increase this or set to None.
-MAX_PA_AGE_HOURS = None
+# Freshness rules (Kevin 2026-12-28; same as Alberta's 2026-12-26 fix).
+# A station gets a 3-hour forecast only if its newest reading is under FORECAST_MAX_READING_AGE_H
+# old, i.e. only if reading + 3 h is still in the future. Normal age at the :18 run is 1.1-1.3 h.
+# The current-conditions grids keep build_current.py's 6 h rule, applied again here because
+# build_current.py leaves the old current_features.csv in place when the feed stops.
+FORECAST_MAX_READING_AGE_H = float(os.getenv("FORECAST_MAX_READING_AGE_H", "3"))
+CURRENT_MAX_READING_AGE_H = 6.0
+# PurpleAir and AirPointer points: same 3 h limit. SK_PA_latest.py already drops sensors over
+# 3 h old, but if that job stops, its file would otherwise be used as it was, indefinitely.
+# PurpleAir last_seen is SK local time with no zone label (e.g. "2026-12-27 01:31:04 PM").
+MAX_PA_AGE_HOURS = 3.0
+MAX_AIRPOINTER_AGE_HOURS = 3.0
+SK_TZ = "America/Regina"
+# Exit code when the current grids were built but no station could be forecast.
+EXIT_FORECAST_UNAVAILABLE = 3
 
 FEATURE_COLS = [
     "AQHI",
@@ -417,20 +429,36 @@ def load_current_station_features() -> pd.DataFrame:
             df[c] = np.nan
         df[c] = pd.to_numeric(df[c], errors="coerce")
 
-    # Conservative fallback: fill missing lag/change/pollutant/met columns from current AQHI or medians.
-    # This prevents operational failure if one live parameter is missing.
+    # Missing inputs (2026-12-28). A station missing its own AQHI history (whole-number AND
+    # decimal column) is not forecast: the model leans almost entirely on it. A pollutant or
+    # weather gap at one station is filled with the other stations' median, as before. An input
+    # missing at EVERY station is left missing, so no station is forecast - it used to be set
+    # to 0 (PM2.5 = 0 everywhere would have pulled every forecast down).
+    hard_missing = pd.Series([""] * len(df), index=df.index)
+    filled = pd.Series([""] * len(df), index=df.index)
     for c in FEATURE_COLS:
+        if c.startswith("AQHI"):
+            dec = c.replace("AQHI", "AQHI_dec", 1)
+            v = df[c].copy()
+            if dec in df.columns:
+                v = pd.to_numeric(df[dec], errors="coerce").fillna(v)
+            hard_missing[v.isna()] += c + " "
+            continue
         if df[c].isna().all():
-            if c.startswith("AQHI_lag"):
-                df[c] = df["AQHI"]
-            elif c.startswith("AQHI_change"):
-                df[c] = 0
-            else:
-                df[c] = 0
-        else:
-            df[c] = df[c].fillna(df[c].median())
+            hard_missing[:] += c + " "
+            continue
+        filled[df[c].isna()] += c + " "
+        df[c] = df[c].fillna(df[c].median())
+    df["forecast_missing_inputs"] = hard_missing.str.strip()
+    df["filled_inputs"] = filled.str.strip()
 
     df = df.dropna(subset=["lat", "lon", "AQHI"])
+    # Reading age. No datetime (the current_map.geojson fallback) = age unknown = not used.
+    if "datetime" in df.columns:
+        rt = pd.to_datetime(df["datetime"], utc=True, errors="coerce")
+        df["reading_age_h"] = (pd.Timestamp.now(tz="UTC") - rt).dt.total_seconds() / 3600
+    else:
+        df["reading_age_h"] = np.nan
     df["source"] = "station"
     df["weight"] = STATION_WEIGHT
     df["aqhi_current"] = pd.to_numeric(df["AQHI"], errors="coerce")
@@ -455,6 +483,7 @@ def load_purpleair() -> pd.DataFrame:
     features = raw.get("features", []) if isinstance(raw, dict) else raw
 
     now = datetime.now(timezone.utc)
+    n_old = 0
 
     for feat in features:
         if isinstance(feat, dict) and feat.get("type") == "Feature":
@@ -472,9 +501,11 @@ def load_purpleair() -> pd.DataFrame:
         last_seen = props.get("last_seen") or props.get("last_modified") or props.get("time_stamp")
         if MAX_PA_AGE_HOURS is not None and last_seen:
             try:
-                ts = pd.to_datetime(last_seen, utc=True).to_pydatetime()
-                age_h = (now - ts).total_seconds() / 3600
+                ts = pd.Timestamp(last_seen)
+                ts = ts.tz_localize(SK_TZ) if ts.tzinfo is None else ts
+                age_h = (now - ts.to_pydatetime()).total_seconds() / 3600
                 if age_h > MAX_PA_AGE_HOURS:
+                    n_old += 1
                     continue
             except Exception:
                 pass
@@ -519,7 +550,7 @@ def load_purpleair() -> pd.DataFrame:
         )
 
     df = pd.DataFrame(records)
-    print(f"Loaded PurpleAir sensors for blending: {len(df)}")
+    print(f"Loaded PurpleAir sensors for blending: {len(df)} ({n_old} left out, over {MAX_PA_AGE_HOURS:g} h old)")
     if not df.empty:
         print(df["aqhi_current"].value_counts().sort_index())
     return df
@@ -540,11 +571,20 @@ def load_airpointer() -> pd.DataFrame:
 
     records = []
     skipped_oob = 0
+    skipped_old = 0
+    now = pd.Timestamp.now(tz="UTC")
     for feat in raw.get("features", []):
         props = feat.get("properties", {})
         coords = feat.get("geometry", {}).get("coordinates", [None, None])
         lon, lat = clean_num(coords[0]), clean_num(coords[1])
         aqhi = clean_num(props.get("AQHI_calc"))
+        try:
+            age_h = (now - pd.Timestamp(props.get("reading_date"))).total_seconds() / 3600
+        except Exception:
+            age_h = float("nan")
+        if not (age_h < MAX_AIRPOINTER_AGE_HOURS):      # also drops a missing or unreadable time
+            skipped_old += 1
+            continue
 
         if lat is None or lon is None or aqhi is None:
             continue
@@ -562,7 +602,8 @@ def load_airpointer() -> pd.DataFrame:
         })
 
     df = pd.DataFrame(records, columns=cols + ["name"])
-    print(f"Loaded AirPointer stations for blending: {len(df)} ({skipped_oob} skipped as out-of-bounds AQHI)")
+    print(f"Loaded AirPointer stations for blending: {len(df)} ({skipped_oob} skipped as out-of-bounds AQHI, "
+          f"{skipped_old} over {MAX_AIRPOINTER_AGE_HOURS:g} h old)")
     if not df.empty:
         print(df[["name", "aqhi_current"]])
     return df
@@ -573,6 +614,8 @@ def load_airpointer() -> pd.DataFrame:
 # =========================================================
 
 def forecast_station_aqhi(stations: pd.DataFrame) -> pd.DataFrame:
+    if stations.empty:
+        return stations.assign(aqhi_forecast=pd.Series(dtype=float), forecast_method=pd.Series(dtype=str))
     model = load_joblib_model(RF_MODEL_PATHS)
     X = stations[FEATURE_COLS].copy()
     # The model was trained on AQHI to one decimal. build_current.py writes AQHI_dec, AQHI_dec_lag1, ... next to
@@ -682,6 +725,7 @@ def build_geojson_grid(
     sk_polygon=None,
     product_name: str = "grid",
     min_points: int = 1,
+    meta: Optional[dict] = None,
 ):
     features = []
     
@@ -745,7 +789,8 @@ def build_geojson_grid(
             }
         )
 
-    output = {"type": "FeatureCollection", "features": features}
+    output = {"type": "FeatureCollection", **(meta or {}),
+              "generated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "features": features}
     output_path.parent.mkdir(parents=True, exist_ok=True)
     with open(output_path, "w", encoding="utf-8") as f:
         json.dump(output, f, separators=(",", ":"))
@@ -757,11 +802,46 @@ def build_geojson_grid(
 # MAIN
 # =========================================================
 
+def build_current_grids(current_pts, sk_polygon):
+    build_geojson_grid(
+        points=current_pts,
+        min_points=MIN_POINTS_SK,
+        value_col="aqhi_current",
+        domain="sk",
+        step=SK_GRID_STEP_DEG,
+        output_path=OUT_SK_CURRENT,
+        sk_polygon=sk_polygon,
+        product_name="current_blended_aqhi",
+    )
+    build_geojson_grid(
+        points=current_pts,
+        min_points=MIN_POINTS_REGINA,
+        value_col="aqhi_current",
+        domain="regina",
+        step=REGINA_GRID_STEP_DEG,
+        output_path=OUT_REGINA_CURRENT,
+        product_name="regina_current_blended_aqhi",
+    )
+
+
 def main():
     print("=== Building SK blended AQHI grids ===")
 
-    stations = load_current_station_features()
-    print(f"Loaded stations: {len(stations)}")
+    all_stations = load_current_station_features()
+    print(f"Loaded stations: {len(all_stations)}")
+    # Current grids: readings under 6 h old (build_current.py's rule).
+    stations = all_stations[all_stations["reading_age_h"] < CURRENT_MAX_READING_AGE_H].copy()
+    for r in all_stations[~(all_stations["reading_age_h"] < CURRENT_MAX_READING_AGE_H)].itertuples():
+        print(f"Current grids: leaving out {r.station}; reading is {r.reading_age_h:.1f} h old")
+    # Forecast: readings under 3 h old and the model's own inputs present.
+    fc_ok = (all_stations["reading_age_h"] < FORECAST_MAX_READING_AGE_H) & (all_stations["forecast_missing_inputs"] == "")
+    for r in all_stations[~fc_ok].itertuples():
+        why = (f"newest reading is {r.reading_age_h:.1f} h old (limit {FORECAST_MAX_READING_AGE_H:g} h)"
+               if not (r.reading_age_h < FORECAST_MAX_READING_AGE_H) else f"missing inputs: {r.forecast_missing_inputs}")
+        print(f"Forecast: skipping {r.station}; {why}")
+    for r in all_stations[fc_ok & (all_stations["filled_inputs"] != "")].itertuples():
+        print(f"Forecast: {r.station} has inputs filled from other stations: {r.filled_inputs}")
+    fc_input = all_stations[fc_ok].copy()
 
     sensors = load_purpleair()
     airpointer = load_airpointer()
@@ -773,7 +853,15 @@ def main():
         print(sensors.head())
         print(sensors["aqhi_current"].describe())
 
-    forecast_stations = forecast_station_aqhi(stations)
+    forecast_stations = forecast_station_aqhi(fc_input)
+    forecast_ok = not forecast_stations.empty
+    if forecast_ok:
+        rt = pd.to_datetime(forecast_stations["datetime"], utc=True)
+        forecast_stations["forecast_valid_utc"] = (rt + pd.Timedelta(hours=3)).dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+        forecast_stations["generated_utc"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        fc_meta = {"reading_utc": rt.max().strftime("%Y-%m-%dT%H:%M:%SZ"),
+                   "valid_utc": (rt.max() + pd.Timedelta(hours=3)).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                   "stations_forecast": int(len(forecast_stations))}
 
     # Current points: observed station AQHI + current PurpleAir eAQHI + AirPointer AQHI.
     current_station_pts = stations[["lat", "lon", "aqhi_current", "weight", "source"]].copy()
@@ -786,6 +874,23 @@ def main():
 
     print("Current blend AQHI by source:")
     print(current_pts.groupby("source")["aqhi_current"].describe())
+
+    if not forecast_ok:
+        sk_polygon = load_sk_polygon()
+        build_current_grids(current_pts, sk_polygon)
+        fresh = all_stations[all_stations["reading_age_h"] < FORECAST_MAX_READING_AGE_H]
+        if len(fresh):
+            reason = ("Saskatchewan stations are up to date but missing forecast inputs: "
+                      + "; ".join(f"{r.station}: {r.forecast_missing_inputs}" for r in fresh.itertuples())[:240])
+        else:
+            reason = (f"No Saskatchewan station has a reading under {FORECAST_MAX_READING_AGE_H:g} h old; newest is "
+                      + (f"{all_stations['reading_age_h'].min():.1f} h old." if all_stations['reading_age_h'].notna().any() else "unknown."))
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("pfu", Path(__file__).resolve().parents[1] / "scripts" / "publish_forecast_unavailable_sk.py")
+        pfu = importlib.util.module_from_spec(spec); spec.loader.exec_module(pfu)
+        pfu.publish(DATA_DIR, reason)
+        print(f"Error: {reason}")
+        raise SystemExit(EXIT_FORECAST_UNAVAILABLE)
 
     # Forecast points: RF forecast station AQHI + PurpleAir/AirPointer persistence
     # (neither has its own forecast model, so current value stands in).
@@ -803,17 +908,8 @@ def main():
 
     sk_polygon = load_sk_polygon()
 
-    # Province-wide overlays.
-    build_geojson_grid(
-        points=current_pts,
-        min_points=MIN_POINTS_SK,
-        value_col="aqhi_current",
-        domain="sk",
-        step=SK_GRID_STEP_DEG,
-        output_path=OUT_SK_CURRENT,
-        sk_polygon=sk_polygon,
-        product_name="current_blended_aqhi",
-    )
+    # Province-wide and Regina current overlays.
+    build_current_grids(current_pts, sk_polygon)
 
     build_geojson_grid(
         points=forecast_pts,
@@ -824,19 +920,10 @@ def main():
         output_path=OUT_SK_FORECAST,
         sk_polygon=sk_polygon,
         product_name="forecast_3h_blended_aqhi_rf_plus_pa_persistence",
+        meta=fc_meta,
     )
 
-    # Regina 100 km overlays.
-    build_geojson_grid(
-        points=current_pts,
-        min_points=MIN_POINTS_REGINA,
-        value_col="aqhi_current",
-        domain="regina",
-        step=REGINA_GRID_STEP_DEG,
-        output_path=OUT_REGINA_CURRENT,
-        product_name="regina_current_blended_aqhi",
-    )
-
+    # Regina 100 km forecast overlay.
     build_geojson_grid(
         points=forecast_pts,
         min_points=MIN_POINTS_REGINA,
@@ -845,17 +932,25 @@ def main():
         step=REGINA_GRID_STEP_DEG,
         output_path=OUT_REGINA_FORECAST,
         product_name="regina_forecast_3h_blended_aqhi_rf_plus_pa_persistence",
+        meta=fc_meta,
     )
 
     # Save station forecast table for debugging and transparency.
+    # (reading time, valid time and age added 2026-12-28 for the forecast archive)
     debug_cols = [
         "station",
         "lat",
         "lon",
+        "datetime",
+        "forecast_valid_utc",
+        "reading_age_h",
         "AQHI",
+        "AQHI_dec",
         "aqhi_forecast",
         "forecast_method",
+        "generated_utc",
     ]
+    forecast_stations["reading_age_h"] = forecast_stations["reading_age_h"].round(2)
     forecast_stations[[c for c in debug_cols if c in forecast_stations.columns]].to_csv(
         DATA_DIR / "station_forecast_3h_debug.csv", index=False
     )
