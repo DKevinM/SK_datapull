@@ -14,54 +14,22 @@
         "station_name": "Meadow Lake",
         "network": "WYAMZ",
         "province": "SK",
-        "reading_date": "2026-12-28T05:00:00+00:00",
+        "reading_date": "2026-12-28T06:00:00+00:00",
         "source_url": "https://wyamz.ca/meadow-lake-air-quality/",
-        "NO": 0.7,
-        "NO2": 8.2,
-        "NOX": 8.8,
-        "O3": 22.2,
-        "PM2.5": 12.0,
-        "TEMP": -7.7,
-        "WS": 0.7,
-        "WD": 219.5,
-        "RH": 69.9,
-        "AP": 957.7,
-        "AQI": 11.0,
-        "AQHI_calc": 2.41,
+        "NO": 0.0,
+        "NO2": 9.9,
+        "NOX": 9.9,
+        "O3": 17.4,
+        "PM2.5": 9.1,
+        "TEMP": -9.3,
+        "WS": 0.1,
+        "WD": 158.8,
+        "RH": 68.9,
+        "AP": 957.8,
+        "AQI": 9.0,
+        "AQHI_calc": 2.34,
         "aqhi_display": 2,
         "aqhi_color": "#0099cb",
-        "aqhi_category": "Low"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -106.4,
-          52.2667
-        ]
-      },
-      "properties": {
-        "station_name": "Clavet",
-        "network": "WYAMZ",
-        "province": "SK",
-        "reading_date": "2026-12-28T05:00:00+00:00",
-        "source_url": "https://wyamz.ca/clavet-air-quality/",
-        "NO": 1.2,
-        "NO2": 6.8,
-        "NOX": 7.9,
-        "O3": 29.6,
-        "PM2.5": 3.0,
-        "TEMP": -9.7,
-        "WS": 0.9,
-        "WD": 255.1,
-        "RH": 78.8,
-        "AP": 953.7,
-        "AQI": 15.0,
-        "AQHI_calc": 2.64,
-        "aqhi_display": 3,
-        "aqhi_color": "#016797",
         "aqhi_category": "Low"
       }
     },
@@ -78,44 +46,15 @@
         "station_name": "Maidstone",
         "network": "WYAMZ",
         "province": "SK",
-        "reading_date": "2026-12-28T05:00:00+00:00",
+        "reading_date": "2026-12-28T06:00:00+00:00",
         "source_url": "https://wyamz.ca/maidstone-air-quality/",
-        "SO2": 0.8,
-        "H2S": 0.76,
-        "TEMP": -11.95,
-        "WS": 0.12,
-        "WD": 201.41,
-        "RH": 72.66,
-        "AP": 949.5,
-        "aqhi_display": null,
-        "aqhi_color": "#D3D3D3",
-        "aqhi_category": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -109.1333,
-          51.9167
-        ]
-      },
-      "properties": {
-        "station_name": "Kerrobert",
-        "network": "WYAMZ",
-        "province": "SK",
-        "reading_date": "2026-12-28T05:00:00+00:00",
-        "source_url": "https://wyamz.ca/kindersley-air-quality/",
-        "SO2": 0.0,
-        "H2S": -0.4,
-        "PM2.5": 2.0,
-        "TEMP": -5.8,
-        "WS": 4.6,
-        "WD": 265.9,
-        "RH": 61.5,
-        "AP": 934.6,
-        "AQI": 2.0,
+        "SO2": 0.81,
+        "H2S": 0.58,
+        "TEMP": -12.92,
+        "WS": 0.44,
+        "WD": 162.59,
+        "RH": 73.85,
+        "AP": 949.49,
         "aqhi_display": null,
         "aqhi_color": "#D3D3D3",
         "aqhi_category": null
@@ -298,6 +237,69 @@
         "aqhi_display": null,
         "aqhi_color": "#D3D3D3",
         "aqhi_category": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.4,
+          52.2667
+        ]
+      },
+      "properties": {
+        "station_name": "Clavet",
+        "network": "WYAMZ",
+        "province": "SK",
+        "reading_date": "2026-12-28T05:00:00+00:00",
+        "source_url": "https://wyamz.ca/clavet-air-quality/",
+        "NO": 1.2,
+        "NO2": 6.8,
+        "NOX": 7.9,
+        "O3": 29.6,
+        "PM2.5": 3.0,
+        "TEMP": -9.7,
+        "WS": 0.9,
+        "WD": 255.1,
+        "RH": 78.8,
+        "AP": 953.7,
+        "AQI": 15.0,
+        "AQHI_calc": 2.64,
+        "aqhi_display": 3,
+        "aqhi_color": "#016797",
+        "aqhi_category": "Low",
+        "held": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.1333,
+          51.9167
+        ]
+      },
+      "properties": {
+        "station_name": "Kerrobert",
+        "network": "WYAMZ",
+        "province": "SK",
+        "reading_date": "2026-12-28T05:00:00+00:00",
+        "source_url": "https://wyamz.ca/kindersley-air-quality/",
+        "SO2": 0.0,
+        "H2S": -0.4,
+        "PM2.5": 2.0,
+        "TEMP": -5.8,
+        "WS": 4.6,
+        "WD": 265.9,
+        "RH": 61.5,
+        "AP": 934.6,
+        "AQI": 2.0,
+        "aqhi_display": null,
+        "aqhi_color": "#D3D3D3",
+        "aqhi_category": null,
+        "held": true
       }
     },
     {
