@@ -6,38 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -106.4,
-          52.2667
-        ]
-      },
-      "properties": {
-        "station_name": "Clavet",
-        "network": "WYAMZ",
-        "province": "SK",
-        "reading_date": "2027-01-01T05:00:00+00:00",
-        "source_url": "https://wyamz.ca/clavet-air-quality/",
-        "NO": 0.2,
-        "NO2": 1.5,
-        "NOX": 1.7,
-        "O3": 43.5,
-        "PM2.5": 4.0,
-        "TEMP": -1.1,
-        "WS": 3.4,
-        "WD": 203.6,
-        "RH": 69.4,
-        "AP": 944.3,
-        "AQI": 22.0,
-        "AQHI_calc": 2.53,
-        "aqhi_display": 3,
-        "aqhi_color": "#016797",
-        "aqhi_category": "Low"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -109.3106,
           53.0961
         ]
@@ -46,44 +14,15 @@
         "station_name": "Maidstone",
         "network": "WYAMZ",
         "province": "SK",
-        "reading_date": "2027-01-01T05:00:00+00:00",
+        "reading_date": "2027-01-01T06:00:00+00:00",
         "source_url": "https://wyamz.ca/maidstone-air-quality/",
-        "SO2": 0.73,
-        "H2S": 0.65,
-        "TEMP": -6.14,
-        "WS": 2.67,
-        "WD": 241.88,
-        "RH": 75.8,
-        "AP": 937.5,
-        "aqhi_display": null,
-        "aqhi_color": "#D3D3D3",
-        "aqhi_category": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -109.1333,
-          51.9167
-        ]
-      },
-      "properties": {
-        "station_name": "Kerrobert",
-        "network": "WYAMZ",
-        "province": "SK",
-        "reading_date": "2027-01-01T05:00:00+00:00",
-        "source_url": "https://wyamz.ca/kindersley-air-quality/",
-        "SO2": 0.1,
-        "H2S": 0.0,
-        "PM2.5": 23.0,
-        "TEMP": -5.7,
-        "WS": 5.1,
-        "WD": 243.9,
-        "RH": 78.8,
-        "AP": 923.6,
-        "AQI": 19.0,
+        "SO2": 1.01,
+        "H2S": 0.97,
+        "TEMP": -6.01,
+        "WS": 2.81,
+        "WD": 251.06,
+        "RH": 72.92,
+        "AP": 938.39,
         "aqhi_display": null,
         "aqhi_color": "#D3D3D3",
         "aqhi_category": null
@@ -119,31 +58,6 @@
         "aqhi_display": 1,
         "aqhi_color": "#01cbff",
         "aqhi_category": "Low"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -101.7194,
-          49.1936
-        ]
-      },
-      "properties": {
-        "station_name": "Glen Ewen",
-        "network": "SESAA",
-        "province": "SK",
-        "reading_date": "2027-01-01T03:00:00+00:00",
-        "source_url": "https://sesaa.ca/glen-ewen-air-quality/",
-        "TEMP": -2.4,
-        "WS": 2.9,
-        "WD": 168.0,
-        "RH": 94.2,
-        "AP": 945.0,
-        "aqhi_display": null,
-        "aqhi_color": "#D3D3D3",
-        "aqhi_category": null
       }
     },
     {
@@ -286,25 +200,114 @@
         "station_name": "East Regina",
         "network": "GPAZ",
         "province": "SK",
-        "reading_date": "2027-01-01T06:00:00+00:00",
+        "reading_date": "2027-01-01T07:00:00+00:00",
         "source_url": "https://www.gpaz.org/airquality/airqualityCB.php?CB=EastRegina",
-        "NO": 0.0,
-        "NO2": 0.0,
-        "NOX": 0.0,
-        "SO2": 0.0,
+        "NO": 0.2,
+        "NO2": 4.0,
+        "NOX": 4.2,
+        "SO2": 2.6,
         "H2S": 0.0,
-        "O3": 0.0,
-        "PM2.5": 11.7,
-        "TEMP": -8.92,
-        "WS": 3.1,
-        "WD": 142.0,
-        "RH": 91.6,
+        "O3": 8.1,
+        "PM2.5": 13.6,
+        "TEMP": -8.24,
+        "WS": 3.5,
+        "WD": 129.0,
+        "RH": 91.9,
         "AP": 0.0,
         "PRE": 0.0,
-        "AQHI_calc": 0.96,
+        "AQHI_calc": 1.05,
         "aqhi_display": 1,
         "aqhi_color": "#01cbff",
         "aqhi_category": "Low"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.4,
+          52.2667
+        ]
+      },
+      "properties": {
+        "station_name": "Clavet",
+        "network": "WYAMZ",
+        "province": "SK",
+        "reading_date": "2027-01-01T05:00:00+00:00",
+        "source_url": "https://wyamz.ca/clavet-air-quality/",
+        "NO": 0.2,
+        "NO2": 1.5,
+        "NOX": 1.7,
+        "O3": 43.5,
+        "PM2.5": 4.0,
+        "TEMP": -1.1,
+        "WS": 3.4,
+        "WD": 203.6,
+        "RH": 69.4,
+        "AP": 944.3,
+        "AQI": 22.0,
+        "AQHI_calc": 2.53,
+        "aqhi_display": 3,
+        "aqhi_color": "#016797",
+        "aqhi_category": "Low",
+        "held": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.1333,
+          51.9167
+        ]
+      },
+      "properties": {
+        "station_name": "Kerrobert",
+        "network": "WYAMZ",
+        "province": "SK",
+        "reading_date": "2027-01-01T05:00:00+00:00",
+        "source_url": "https://wyamz.ca/kindersley-air-quality/",
+        "SO2": 0.1,
+        "H2S": 0.0,
+        "PM2.5": 23.0,
+        "TEMP": -5.7,
+        "WS": 5.1,
+        "WD": 243.9,
+        "RH": 78.8,
+        "AP": 923.6,
+        "AQI": 19.0,
+        "aqhi_display": null,
+        "aqhi_color": "#D3D3D3",
+        "aqhi_category": null,
+        "held": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.7194,
+          49.1936
+        ]
+      },
+      "properties": {
+        "station_name": "Glen Ewen",
+        "network": "SESAA",
+        "province": "SK",
+        "reading_date": "2027-01-01T03:00:00+00:00",
+        "source_url": "https://sesaa.ca/glen-ewen-air-quality/",
+        "TEMP": -2.4,
+        "WS": 2.9,
+        "WD": 168.0,
+        "RH": 94.2,
+        "AP": 945.0,
+        "aqhi_display": null,
+        "aqhi_color": "#D3D3D3",
+        "aqhi_category": null,
+        "held": true
       }
     },
     {
